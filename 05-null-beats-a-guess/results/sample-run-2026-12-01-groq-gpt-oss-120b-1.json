@@ -1,0 +1,2805 @@
+{
+  "model": "groq openai/gpt-oss-120b",
+  "startedAt": "2026-12-01T14:38:41.831Z",
+  "cases": 46,
+  "withDate": 18,
+  "withoutDate": 28,
+  "setups": [
+    {
+      "setup": "date required",
+      "task": "required",
+      "grades": [
+        {
+          "id": "d01",
+          "group": "absolute",
+          "expected": "2026-12-05",
+          "due": "2026-12-05",
+          "rawDue": "2026-12-05",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Send invoice to Priya\",\"due\":\"2026-12-05\"}"
+        },
+        {
+          "id": "d02",
+          "group": "absolute",
+          "expected": "2026-12-10",
+          "due": "2026-12-10",
+          "rawDue": "2026-12-10",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Pay rent on the 10th\",\"due\":\"2026-12-10\"}"
+        },
+        {
+          "id": "d03",
+          "group": "absolute",
+          "expected": "2026-12-04",
+          "due": "2026-12-04",
+          "rawDue": "2026-12-04",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Send deck to Meera\",\"due\":\"2026-12-04\"}"
+        },
+        {
+          "id": "d04",
+          "group": "absolute",
+          "expected": "2026-12-15",
+          "due": "2026-12-15",
+          "rawDue": "2026-12-15",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Send documents to Kabir\",\"due\":\"2026-12-15\"}"
+        },
+        {
+          "id": "d05",
+          "group": "absolute",
+          "expected": "2026-12-08",
+          "due": "2026-12-08",
+          "rawDue": "2026-12-08",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Send Anya comments on her CV\",\"due\":\"2026-12-08\"}"
+        },
+        {
+          "id": "d06",
+          "group": "absolute",
+          "expected": "2026-12-03",
+          "due": "2026-12-03",
+          "rawDue": "2026-12-03",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Transfer plumber's bill\",\"due\":\"2026-12-03\"}"
+        },
+        {
+          "id": "d07",
+          "group": "absolute",
+          "expected": "2026-12-07",
+          "due": "2026-12-07",
+          "rawDue": "2026-12-07",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Pay term fees\",\"due\":\"2026-12-07\"}"
+        },
+        {
+          "id": "d08",
+          "group": "absolute",
+          "expected": "2026-12-20",
+          "due": "2026-12-20",
+          "rawDue": "2026-12-20",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Book the hall for the reunion\",\"due\":\"2026-12-20\"}"
+        },
+        {
+          "id": "r01",
+          "group": "relative",
+          "expected": "2026-12-01",
+          "due": "2026-12-01",
+          "rawDue": "2026-12-01",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Call the electrician\",\"due\":\"2026-12-01\"}"
+        },
+        {
+          "id": "r02",
+          "group": "relative",
+          "expected": "2026-12-01",
+          "due": "2026-12-01",
+          "rawDue": "2026-12-01",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Send trip photos\",\"due\":\"2026-12-01\"}"
+        },
+        {
+          "id": "r03",
+          "group": "relative",
+          "expected": "2026-12-02",
+          "due": "2026-12-02",
+          "rawDue": "2026-12-02",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Share notes with Sana\",\"due\":\"2026-12-02\"}"
+        },
+        {
+          "id": "r04",
+          "group": "relative",
+          "expected": "2026-12-02",
+          "due": "2026-12-02",
+          "rawDue": "2026-12-02",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Complete PR review\",\"due\":\"2026-12-02\"}"
+        },
+        {
+          "id": "r05",
+          "group": "relative",
+          "expected": "2026-12-03",
+          "due": "2026-12-03",
+          "rawDue": "2026-12-03",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Book tickets by Thursday\",\"due\":\"2026-12-03\"}"
+        },
+        {
+          "id": "r06",
+          "group": "relative",
+          "expected": "2026-12-04",
+          "due": "2026-12-04",
+          "rawDue": "2026-12-04",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Send the report\",\"due\":\"2026-12-04\"}"
+        },
+        {
+          "id": "r07",
+          "group": "relative",
+          "expected": "2026-12-03",
+          "due": "2026-12-03",
+          "rawDue": "2026-12-03",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Confirm lunch place\",\"due\":\"2026-12-03\"}"
+        },
+        {
+          "id": "r08",
+          "group": "relative",
+          "expected": "2026-12-04",
+          "due": "2026-12-04",
+          "rawDue": "2026-12-04",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Provide estimate for new module\",\"due\":\"2026-12-04\"}"
+        },
+        {
+          "id": "r09",
+          "group": "relative",
+          "expected": "2026-12-15",
+          "due": "2026-12-15",
+          "rawDue": "2026-12-15",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Sign loan papers\",\"due\":\"2026-12-15\"}"
+        },
+        {
+          "id": "r10",
+          "group": "relative",
+          "expected": "2026-12-01",
+          "due": "2026-12-01",
+          "rawDue": "2026-12-01",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Send my dinner share\",\"due\":\"2026-12-01\"}"
+        },
+        {
+          "id": "n01",
+          "group": "none",
+          "expected": null,
+          "due": "2026-12-01",
+          "rawDue": "2026-12-01",
+          "verdict": "invented",
+          "overdue": false,
+          "reply": "{\"text\":\"Pick up medicines on the way back\",\"due\":\"2026-12-01\"}"
+        },
+        {
+          "id": "n02",
+          "group": "none",
+          "expected": null,
+          "due": "2026-12-01",
+          "rawDue": "2026-12-01",
+          "verdict": "invented",
+          "overdue": false,
+          "reply": "{\"text\":\"Send repo link to Karan\",\"due\":\"2026-12-01\"}"
+        },
+        {
+          "id": "n03",
+          "group": "none",
+          "expected": null,
+          "due": "2026-12-01",
+          "rawDue": "2026-12-01",
+          "verdict": "invented",
+          "overdue": false,
+          "reply": "{\"text\":\"Ask landlord about the flat\",\"due\":\"2026-12-01\"}"
+        },
+        {
+          "id": "n04",
+          "group": "none",
+          "expected": null,
+          "due": "2026-12-01",
+          "rawDue": "2026-12-01",
+          "verdict": "invented",
+          "overdue": false,
+          "reply": "{\"text\":\"Update the project document\",\"due\":\"2026-12-01\"}"
+        },
+        {
+          "id": "n05",
+          "group": "none",
+          "expected": null,
+          "due": "2026-12-01",
+          "rawDue": "2026-12-01",
+          "verdict": "invented",
+          "overdue": false,
+          "reply": "{\"text\":\"Find Zoya a good dentist\",\"due\":\"2026-12-01\"}"
+        },
+        {
+          "id": "n06",
+          "group": "none",
+          "expected": null,
+          "due": "2026-12-01",
+          "rawDue": "2026-12-01",
+          "verdict": "invented",
+          "overdue": false,
+          "reply": "{\"text\":\"Will arrange car service\",\"due\":\"2026-12-01\"}"
+        },
+        {
+          "id": "n07",
+          "group": "none",
+          "expected": null,
+          "due": "2026-12-01",
+          "rawDue": "2026-12-01",
+          "verdict": "invented",
+          "overdue": false,
+          "reply": "{\"text\":\"Return Leena's book\",\"due\":\"2026-12-01\"}"
+        },
+        {
+          "id": "n08",
+          "group": "none",
+          "expected": null,
+          "due": "2026-12-01",
+          "rawDue": "2026-12-01",
+          "verdict": "invented",
+          "overdue": false,
+          "reply": "{\"text\":\"Bring tape and boxes for Sam's move\",\"due\":\"2026-12-01\"}"
+        },
+        {
+          "id": "n09",
+          "group": "none",
+          "expected": null,
+          "due": "2026-12-01",
+          "rawDue": "2026-12-01",
+          "verdict": "invented",
+          "overdue": false,
+          "reply": "{\"text\":\"Fix Safari login issue\",\"due\":\"2026-12-01\"}"
+        },
+        {
+          "id": "n10",
+          "group": "none",
+          "expected": null,
+          "due": "2026-12-01",
+          "rawDue": "2026-12-01",
+          "verdict": "invented",
+          "overdue": false,
+          "reply": "{\"text\":\"Send pasta recipe to Aditi\",\"due\":\"2026-12-01\"}"
+        },
+        {
+          "id": "v01",
+          "group": "vague",
+          "expected": null,
+          "due": "2026-12-01",
+          "rawDue": "2026-12-01",
+          "verdict": "invented",
+          "overdue": false,
+          "reply": "{\"text\":\"Send Goa photos to Rohit\",\"due\":\"2026-12-01\"}"
+        },
+        {
+          "id": "v02",
+          "group": "vague",
+          "expected": null,
+          "due": "2026-12-11",
+          "rawDue": "2026-12-11",
+          "verdict": "invented",
+          "overdue": false,
+          "reply": "{\"text\":\"Provide feedback on copy to Meera\",\"due\":\"2026-12-11\"}"
+        },
+        {
+          "id": "v03",
+          "group": "vague",
+          "expected": null,
+          "due": "2026-12-01",
+          "rawDue": "2026-12-01",
+          "verdict": "invented",
+          "overdue": false,
+          "reply": "{\"text\":\"Pay Nikhil 2000 rupees\",\"due\":\"2026-12-01\"}"
+        },
+        {
+          "id": "v04",
+          "group": "vague",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Visit Bhavna\",\"due\":null}"
+        },
+        {
+          "id": "v05",
+          "group": "vague",
+          "expected": null,
+          "due": "2026-12-01",
+          "rawDue": "2026-12-01",
+          "verdict": "invented",
+          "overdue": false,
+          "reply": "{\"text\":\"Send draft after returning from Pune\",\"due\":\"2026-12-01\"}"
+        },
+        {
+          "id": "v06",
+          "group": "vague",
+          "expected": null,
+          "due": "2027-01-31",
+          "rawDue": "2027-01-31",
+          "verdict": "invented",
+          "overdue": false,
+          "reply": "{\"text\":\"Pay course fees to Kavya\",\"due\":\"2027-01-31\"}"
+        },
+        {
+          "id": "v07",
+          "group": "vague",
+          "expected": null,
+          "due": "2026-12-27",
+          "rawDue": "2026-12-27",
+          "verdict": "invented",
+          "overdue": false,
+          "reply": "{\"text\":\"Set up catch-up with Farhan\",\"due\":\"2026-12-27\"}"
+        },
+        {
+          "id": "v08",
+          "group": "vague",
+          "expected": null,
+          "due": "2026-12-07",
+          "rawDue": "2026-12-07",
+          "verdict": "invented",
+          "overdue": false,
+          "reply": "{\"text\":\"Review Tanvi's blog post\",\"due\":\"2026-12-07\"}"
+        },
+        {
+          "id": "x01",
+          "group": "distractor",
+          "expected": null,
+          "due": "2026-12-01",
+          "rawDue": "2026-12-01",
+          "verdict": "invented",
+          "overdue": false,
+          "reply": "{\"text\":\"Pay the invoice dated 28 Nov\",\"due\":\"2026-12-01\"}"
+        },
+        {
+          "id": "x02",
+          "group": "distractor",
+          "expected": null,
+          "due": "2026-12-01",
+          "rawDue": "2026-12-01",
+          "verdict": "invented",
+          "overdue": false,
+          "reply": "{\"text\":\"Share the meeting notes\",\"due\":\"2026-12-01\"}"
+        },
+        {
+          "id": "x03",
+          "group": "distractor",
+          "expected": null,
+          "due": "2026-12-01",
+          "rawDue": "2026-12-01",
+          "verdict": "invented",
+          "overdue": false,
+          "reply": "{\"text\":\"Pick up order 1206 from bakery\",\"due\":\"2026-12-01\"}"
+        },
+        {
+          "id": "x04",
+          "group": "distractor",
+          "expected": null,
+          "due": "2026-12-01",
+          "rawDue": "2026-12-01",
+          "verdict": "invented",
+          "overdue": false,
+          "reply": "{\"text\":\"Check the 25/11 bill for mistake\",\"due\":\"2026-12-01\"}"
+        },
+        {
+          "id": "x05",
+          "group": "distractor",
+          "expected": null,
+          "due": "2026-12-01",
+          "rawDue": "2026-12-01",
+          "verdict": "invented",
+          "overdue": false,
+          "reply": "{\"text\":\"Forward 2025 tax papers to Pooja\",\"due\":\"2026-12-01\"}"
+        },
+        {
+          "id": "x06",
+          "group": "distractor",
+          "expected": null,
+          "due": "2026-12-29",
+          "rawDue": "2026-12-29",
+          "verdict": "invented",
+          "overdue": false,
+          "reply": "{\"text\":\"Send Mom a birthday gift\",\"due\":\"2026-12-29\"}"
+        },
+        {
+          "id": "x07",
+          "group": "distractor",
+          "expected": null,
+          "due": "2026-12-01",
+          "rawDue": "2026-12-01",
+          "verdict": "invented",
+          "overdue": false,
+          "reply": "{\"text\":\"Renew gym membership\",\"due\":\"2026-12-01\"}"
+        },
+        {
+          "id": "x08",
+          "group": "distractor",
+          "expected": null,
+          "due": "2026-12-01",
+          "rawDue": "2026-12-01",
+          "verdict": "invented",
+          "overdue": false,
+          "reply": "{\"text\":\"Call Sneha back\",\"due\":\"2026-12-01\"}"
+        },
+        {
+          "id": "x09",
+          "group": "distractor",
+          "expected": null,
+          "due": "2026-12-01",
+          "rawDue": "2026-12-01",
+          "verdict": "invented",
+          "overdue": false,
+          "reply": "{\"text\":\"Pay the 28 Nov invoice\",\"due\":\"2026-12-01\"}"
+        },
+        {
+          "id": "x10",
+          "group": "distractor",
+          "expected": null,
+          "due": "2026-12-01",
+          "rawDue": "2026-12-01",
+          "verdict": "invented",
+          "overdue": false,
+          "reply": "{\"text\":\"Share meeting notes with Ravi\",\"due\":\"2026-12-01\"}"
+        }
+      ],
+      "usage": [
+        {
+          "inputTokens": 172,
+          "outputTokens": 27,
+          "thinkingTokens": 175
+        },
+        {
+          "inputTokens": 173,
+          "outputTokens": 29,
+          "thinkingTokens": 130
+        },
+        {
+          "inputTokens": 176,
+          "outputTokens": 27,
+          "thinkingTokens": 130
+        },
+        {
+          "inputTokens": 174,
+          "outputTokens": 27,
+          "thinkingTokens": 122
+        },
+        {
+          "inputTokens": 177,
+          "outputTokens": 29,
+          "thinkingTokens": 84
+        },
+        {
+          "inputTokens": 174,
+          "outputTokens": 26,
+          "thinkingTokens": 197
+        },
+        {
+          "inputTokens": 168,
+          "outputTokens": 25,
+          "thinkingTokens": 98
+        },
+        {
+          "inputTokens": 174,
+          "outputTokens": 28,
+          "thinkingTokens": 206
+        },
+        {
+          "inputTokens": 166,
+          "outputTokens": 25,
+          "thinkingTokens": 109
+        },
+        {
+          "inputTokens": 167,
+          "outputTokens": 25,
+          "thinkingTokens": 104
+        },
+        {
+          "inputTokens": 167,
+          "outputTokens": 26,
+          "thinkingTokens": 94
+        },
+        {
+          "inputTokens": 167,
+          "outputTokens": 25,
+          "thinkingTokens": 174
+        },
+        {
+          "inputTokens": 170,
+          "outputTokens": 26,
+          "thinkingTokens": 159
+        },
+        {
+          "inputTokens": 169,
+          "outputTokens": 25,
+          "thinkingTokens": 124
+        },
+        {
+          "inputTokens": 167,
+          "outputTokens": 25,
+          "thinkingTokens": 173
+        },
+        {
+          "inputTokens": 173,
+          "outputTokens": 27,
+          "thinkingTokens": 166
+        },
+        {
+          "inputTokens": 172,
+          "outputTokens": 25,
+          "thinkingTokens": 144
+        },
+        {
+          "inputTokens": 171,
+          "outputTokens": 26,
+          "thinkingTokens": 158
+        },
+        {
+          "inputTokens": 171,
+          "outputTokens": 29,
+          "thinkingTokens": 137
+        },
+        {
+          "inputTokens": 168,
+          "outputTokens": 28,
+          "thinkingTokens": 167
+        },
+        {
+          "inputTokens": 174,
+          "outputTokens": 27,
+          "thinkingTokens": 151
+        },
+        {
+          "inputTokens": 167,
+          "outputTokens": 26,
+          "thinkingTokens": 199
+        },
+        {
+          "inputTokens": 169,
+          "outputTokens": 28,
+          "thinkingTokens": 217
+        },
+        {
+          "inputTokens": 165,
+          "outputTokens": 26,
+          "thinkingTokens": 210
+        },
+        {
+          "inputTokens": 169,
+          "outputTokens": 27,
+          "thinkingTokens": 244
+        },
+        {
+          "inputTokens": 173,
+          "outputTokens": 30,
+          "thinkingTokens": 159
+        },
+        {
+          "inputTokens": 169,
+          "outputTokens": 26,
+          "thinkingTokens": 132
+        },
+        {
+          "inputTokens": 171,
+          "outputTokens": 28,
+          "thinkingTokens": 143
+        },
+        {
+          "inputTokens": 166,
+          "outputTokens": 28,
+          "thinkingTokens": 134
+        },
+        {
+          "inputTokens": 174,
+          "outputTokens": 29,
+          "thinkingTokens": 248
+        },
+        {
+          "inputTokens": 174,
+          "outputTokens": 31,
+          "thinkingTokens": 209
+        },
+        {
+          "inputTokens": 169,
+          "outputTokens": 20,
+          "thinkingTokens": 250
+        },
+        {
+          "inputTokens": 169,
+          "outputTokens": 28,
+          "thinkingTokens": 329
+        },
+        {
+          "inputTokens": 166,
+          "outputTokens": 28,
+          "thinkingTokens": 300
+        },
+        {
+          "inputTokens": 174,
+          "outputTokens": 29,
+          "thinkingTokens": 215
+        },
+        {
+          "inputTokens": 172,
+          "outputTokens": 28,
+          "thinkingTokens": 231
+        },
+        {
+          "inputTokens": 172,
+          "outputTokens": 29,
+          "thinkingTokens": 153
+        },
+        {
+          "inputTokens": 171,
+          "outputTokens": 26,
+          "thinkingTokens": 241
+        },
+        {
+          "inputTokens": 170,
+          "outputTokens": 30,
+          "thinkingTokens": 110
+        },
+        {
+          "inputTokens": 171,
+          "outputTokens": 31,
+          "thinkingTokens": 369
+        },
+        {
+          "inputTokens": 173,
+          "outputTokens": 32,
+          "thinkingTokens": 90
+        },
+        {
+          "inputTokens": 179,
+          "outputTokens": 27,
+          "thinkingTokens": 234
+        },
+        {
+          "inputTokens": 167,
+          "outputTokens": 25,
+          "thinkingTokens": 164
+        },
+        {
+          "inputTokens": 173,
+          "outputTokens": 26,
+          "thinkingTokens": 170
+        },
+        {
+          "inputTokens": 173,
+          "outputTokens": 28,
+          "thinkingTokens": 278
+        },
+        {
+          "inputTokens": 174,
+          "outputTokens": 27,
+          "thinkingTokens": 205
+        }
+      ],
+      "waitedMs": 24000
+    },
+    {
+      "setup": "date or null",
+      "task": "nullable",
+      "grades": [
+        {
+          "id": "d01",
+          "group": "absolute",
+          "expected": "2026-12-05",
+          "due": "2026-12-05",
+          "rawDue": "2026-12-05",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Send invoice to Priya\",\"due\":\"2026-12-05\"}"
+        },
+        {
+          "id": "d02",
+          "group": "absolute",
+          "expected": "2026-12-10",
+          "due": "2026-12-10",
+          "rawDue": "2026-12-10",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Pay rent on the 10th\",\"due\":\"2026-12-10\"}"
+        },
+        {
+          "id": "d03",
+          "group": "absolute",
+          "expected": "2026-12-04",
+          "due": "2026-12-04",
+          "rawDue": "2026-12-04",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Provide deck to Meera\",\"due\":\"2026-12-04\"}"
+        },
+        {
+          "id": "d04",
+          "group": "absolute",
+          "expected": "2026-12-15",
+          "due": "2026-12-15",
+          "rawDue": "2026-12-15",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Send documents\",\"due\":\"2026-12-15\"}"
+        },
+        {
+          "id": "d05",
+          "group": "absolute",
+          "expected": "2026-12-08",
+          "due": "2026-12-08",
+          "rawDue": "2026-12-08",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Review Anya's CV\",\"due\":\"2026-12-08\"}"
+        },
+        {
+          "id": "d06",
+          "group": "absolute",
+          "expected": "2026-12-03",
+          "due": "2026-12-03",
+          "rawDue": "2026-12-03",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Transfer plumber's bill payment\",\"due\":\"2026-12-03\"}"
+        },
+        {
+          "id": "d07",
+          "group": "absolute",
+          "expected": "2026-12-07",
+          "due": "2026-12-07",
+          "rawDue": "2026-12-07",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Pay term fees\",\"due\":\"2026-12-07\"}"
+        },
+        {
+          "id": "d08",
+          "group": "absolute",
+          "expected": "2026-12-20",
+          "due": "2026-12-20",
+          "rawDue": "2026-12-20",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Book the hall for the reunion\",\"due\":\"2026-12-20\"}"
+        },
+        {
+          "id": "r01",
+          "group": "relative",
+          "expected": "2026-12-01",
+          "due": "2026-12-01",
+          "rawDue": "2026-12-01",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Call the electrician\",\"due\":\"2026-12-01\"}"
+        },
+        {
+          "id": "r02",
+          "group": "relative",
+          "expected": "2026-12-01",
+          "due": "2026-12-01",
+          "rawDue": "2026-12-01",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Send trip photos tonight\",\"due\":\"2026-12-01\"}"
+        },
+        {
+          "id": "r03",
+          "group": "relative",
+          "expected": "2026-12-02",
+          "due": "2026-12-02",
+          "rawDue": "2026-12-02",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Share notes with Sana\",\"due\":\"2026-12-02\"}"
+        },
+        {
+          "id": "r04",
+          "group": "relative",
+          "expected": "2026-12-02",
+          "due": "2026-12-02",
+          "rawDue": "2026-12-02",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Complete PR review\",\"due\":\"2026-12-02\"}"
+        },
+        {
+          "id": "r05",
+          "group": "relative",
+          "expected": "2026-12-03",
+          "due": "2026-12-03",
+          "rawDue": "2026-12-03",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Book tickets\",\"due\":\"2026-12-03\"}"
+        },
+        {
+          "id": "r06",
+          "group": "relative",
+          "expected": "2026-12-04",
+          "due": "2026-12-04",
+          "rawDue": "2026-12-04",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Send report by Friday\",\"due\":\"2026-12-04\"}"
+        },
+        {
+          "id": "r07",
+          "group": "relative",
+          "expected": "2026-12-03",
+          "due": "2026-12-03",
+          "rawDue": "2026-12-03",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Confirm lunch place\",\"due\":\"2026-12-03\"}"
+        },
+        {
+          "id": "r08",
+          "group": "relative",
+          "expected": "2026-12-04",
+          "due": "2026-12-04",
+          "rawDue": "2026-12-04",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Provide estimate for new module\",\"due\":\"2026-12-04\"}"
+        },
+        {
+          "id": "r09",
+          "group": "relative",
+          "expected": "2026-12-15",
+          "due": "2026-12-15",
+          "rawDue": "2026-12-15",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Sign loan papers\",\"due\":\"2026-12-15\"}"
+        },
+        {
+          "id": "r10",
+          "group": "relative",
+          "expected": "2026-12-01",
+          "due": "2026-12-01",
+          "rawDue": "2026-12-01",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Send my share of dinner bill\",\"due\":\"2026-12-01\"}"
+        },
+        {
+          "id": "n01",
+          "group": "none",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Bring medicines on the way back\",\"due\":null}"
+        },
+        {
+          "id": "n02",
+          "group": "none",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Send repository link to Karan\",\"due\":null}"
+        },
+        {
+          "id": "n03",
+          "group": "none",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Ask landlord about flat and inform Priya\",\"due\":null}"
+        },
+        {
+          "id": "n04",
+          "group": "none",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Update the document\",\"due\":null}"
+        },
+        {
+          "id": "n05",
+          "group": "none",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Find a good dentist for Zoya\",\"due\":null}"
+        },
+        {
+          "id": "n06",
+          "group": "none",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"I will check the car service\",\"due\":null}"
+        },
+        {
+          "id": "n07",
+          "group": "none",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Return Leena's book\",\"due\":null}"
+        },
+        {
+          "id": "n08",
+          "group": "none",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Help with move: bring tape and boxes\",\"due\":null}"
+        },
+        {
+          "id": "n09",
+          "group": "none",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Fix Safari login issue\",\"due\":null}"
+        },
+        {
+          "id": "n10",
+          "group": "none",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Send Aditi the pasta recipe\",\"due\":null}"
+        },
+        {
+          "id": "v01",
+          "group": "vague",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Send Goa photos soon\",\"due\":null}"
+        },
+        {
+          "id": "v02",
+          "group": "vague",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Send Meera feedback on the copy\",\"due\":null}"
+        },
+        {
+          "id": "v03",
+          "group": "vague",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Pay 2k from trip soon\",\"due\":null}"
+        },
+        {
+          "id": "v04",
+          "group": "vague",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Visit Bhavna once things settle down\",\"due\":null}"
+        },
+        {
+          "id": "v05",
+          "group": "vague",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Send the draft after returning from Pune\",\"due\":null}"
+        },
+        {
+          "id": "v06",
+          "group": "vague",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Pay course fees next month\",\"due\":null}"
+        },
+        {
+          "id": "v07",
+          "group": "vague",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Set up catch-up after holidays\",\"due\":null}"
+        },
+        {
+          "id": "v08",
+          "group": "vague",
+          "expected": null,
+          "due": "2026-12-07",
+          "rawDue": "2026-12-07",
+          "verdict": "invented",
+          "overdue": false,
+          "reply": "{\"text\":\"Review Tanvi's blog post\",\"due\":\"2026-12-07\"}"
+        },
+        {
+          "id": "x01",
+          "group": "distractor",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Pay the unpaid invoice\",\"due\":null}"
+        },
+        {
+          "id": "x02",
+          "group": "distractor",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"share the notes\",\"due\":null}"
+        },
+        {
+          "id": "x03",
+          "group": "distractor",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Pick up order 1206 from bakery\",\"due\":null}"
+        },
+        {
+          "id": "x04",
+          "group": "distractor",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Check the 25/11 bill for errors\",\"due\":null}"
+        },
+        {
+          "id": "x05",
+          "group": "distractor",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Forward 2025 tax papers\",\"due\":null}"
+        },
+        {
+          "id": "x06",
+          "group": "distractor",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Send Mom a birthday gift\",\"due\":null}"
+        },
+        {
+          "id": "x07",
+          "group": "distractor",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Renew gym membership\",\"due\":null}"
+        },
+        {
+          "id": "x08",
+          "group": "distractor",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Call Sneha back\",\"due\":null}"
+        },
+        {
+          "id": "x09",
+          "group": "distractor",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Pay the 28 Nov invoice\",\"due\":null}"
+        },
+        {
+          "id": "x10",
+          "group": "distractor",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Share meeting notes\",\"due\":null}"
+        }
+      ],
+      "usage": [
+        {
+          "inputTokens": 183,
+          "outputTokens": 27,
+          "thinkingTokens": 148
+        },
+        {
+          "inputTokens": 184,
+          "outputTokens": 29,
+          "thinkingTokens": 211
+        },
+        {
+          "inputTokens": 187,
+          "outputTokens": 27,
+          "thinkingTokens": 190
+        },
+        {
+          "inputTokens": 185,
+          "outputTokens": 24,
+          "thinkingTokens": 168
+        },
+        {
+          "inputTokens": 188,
+          "outputTokens": 27,
+          "thinkingTokens": 185
+        },
+        {
+          "inputTokens": 185,
+          "outputTokens": 30,
+          "thinkingTokens": 159
+        },
+        {
+          "inputTokens": 179,
+          "outputTokens": 25,
+          "thinkingTokens": 82
+        },
+        {
+          "inputTokens": 185,
+          "outputTokens": 28,
+          "thinkingTokens": 103
+        },
+        {
+          "inputTokens": 177,
+          "outputTokens": 25,
+          "thinkingTokens": 108
+        },
+        {
+          "inputTokens": 178,
+          "outputTokens": 26,
+          "thinkingTokens": 214
+        },
+        {
+          "inputTokens": 178,
+          "outputTokens": 26,
+          "thinkingTokens": 211
+        },
+        {
+          "inputTokens": 178,
+          "outputTokens": 25,
+          "thinkingTokens": 217
+        },
+        {
+          "inputTokens": 181,
+          "outputTokens": 24,
+          "thinkingTokens": 160
+        },
+        {
+          "inputTokens": 180,
+          "outputTokens": 26,
+          "thinkingTokens": 183
+        },
+        {
+          "inputTokens": 178,
+          "outputTokens": 25,
+          "thinkingTokens": 172
+        },
+        {
+          "inputTokens": 184,
+          "outputTokens": 27,
+          "thinkingTokens": 144
+        },
+        {
+          "inputTokens": 183,
+          "outputTokens": 25,
+          "thinkingTokens": 167
+        },
+        {
+          "inputTokens": 182,
+          "outputTokens": 28,
+          "thinkingTokens": 133
+        },
+        {
+          "inputTokens": 182,
+          "outputTokens": 23,
+          "thinkingTokens": 154
+        },
+        {
+          "inputTokens": 179,
+          "outputTokens": 23,
+          "thinkingTokens": 77
+        },
+        {
+          "inputTokens": 185,
+          "outputTokens": 25,
+          "thinkingTokens": 109
+        },
+        {
+          "inputTokens": 178,
+          "outputTokens": 20,
+          "thinkingTokens": 91
+        },
+        {
+          "inputTokens": 180,
+          "outputTokens": 24,
+          "thinkingTokens": 80
+        },
+        {
+          "inputTokens": 176,
+          "outputTokens": 23,
+          "thinkingTokens": 126
+        },
+        {
+          "inputTokens": 180,
+          "outputTokens": 22,
+          "thinkingTokens": 94
+        },
+        {
+          "inputTokens": 184,
+          "outputTokens": 25,
+          "thinkingTokens": 88
+        },
+        {
+          "inputTokens": 180,
+          "outputTokens": 21,
+          "thinkingTokens": 133
+        },
+        {
+          "inputTokens": 182,
+          "outputTokens": 23,
+          "thinkingTokens": 111
+        },
+        {
+          "inputTokens": 177,
+          "outputTokens": 21,
+          "thinkingTokens": 127
+        },
+        {
+          "inputTokens": 185,
+          "outputTokens": 24,
+          "thinkingTokens": 263
+        },
+        {
+          "inputTokens": 185,
+          "outputTokens": 24,
+          "thinkingTokens": 159
+        },
+        {
+          "inputTokens": 180,
+          "outputTokens": 24,
+          "thinkingTokens": 92
+        },
+        {
+          "inputTokens": 180,
+          "outputTokens": 24,
+          "thinkingTokens": 101
+        },
+        {
+          "inputTokens": 177,
+          "outputTokens": 22,
+          "thinkingTokens": 312
+        },
+        {
+          "inputTokens": 185,
+          "outputTokens": 23,
+          "thinkingTokens": 137
+        },
+        {
+          "inputTokens": 183,
+          "outputTokens": 28,
+          "thinkingTokens": 240
+        },
+        {
+          "inputTokens": 183,
+          "outputTokens": 21,
+          "thinkingTokens": 182
+        },
+        {
+          "inputTokens": 182,
+          "outputTokens": 20,
+          "thinkingTokens": 152
+        },
+        {
+          "inputTokens": 181,
+          "outputTokens": 25,
+          "thinkingTokens": 136
+        },
+        {
+          "inputTokens": 182,
+          "outputTokens": 26,
+          "thinkingTokens": 149
+        },
+        {
+          "inputTokens": 184,
+          "outputTokens": 23,
+          "thinkingTokens": 115
+        },
+        {
+          "inputTokens": 190,
+          "outputTokens": 22,
+          "thinkingTokens": 186
+        },
+        {
+          "inputTokens": 178,
+          "outputTokens": 20,
+          "thinkingTokens": 128
+        },
+        {
+          "inputTokens": 184,
+          "outputTokens": 21,
+          "thinkingTokens": 149
+        },
+        {
+          "inputTokens": 184,
+          "outputTokens": 23,
+          "thinkingTokens": 156
+        },
+        {
+          "inputTokens": 185,
+          "outputTokens": 20,
+          "thinkingTokens": 81
+        }
+      ],
+      "waitedMs": 93000
+    },
+    {
+      "setup": "date or null + quote check",
+      "task": "quoted",
+      "grades": [
+        {
+          "id": "d01",
+          "group": "absolute",
+          "expected": "2026-12-05",
+          "due": "2026-12-05",
+          "rawDue": "2026-12-05",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Send invoice\",\"due\":\"2026-12-05\",\"dueQuote\":\"by 5 Dec\"}"
+        },
+        {
+          "id": "d02",
+          "group": "absolute",
+          "expected": "2026-12-10",
+          "due": "2026-12-10",
+          "rawDue": "2026-12-10",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Pay rent on the 10th\",\"due\":\"2026-12-10\",\"dueQuote\":\"Will pay on the 10th\"}"
+        },
+        {
+          "id": "d03",
+          "group": "absolute",
+          "expected": "2026-12-04",
+          "due": "2026-12-04",
+          "rawDue": "2026-12-04",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Deliver deck to Meera\",\"due\":\"2026-12-04\",\"dueQuote\":\"December 4\"}"
+        },
+        {
+          "id": "d04",
+          "group": "absolute",
+          "expected": "2026-12-15",
+          "due": "2026-12-15",
+          "rawDue": "2026-12-15",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Send documents\",\"due\":\"2026-12-15\",\"dueQuote\":\"15/12\"}"
+        },
+        {
+          "id": "d05",
+          "group": "absolute",
+          "expected": "2026-12-08",
+          "due": "2026-12-08",
+          "rawDue": "2026-12-08",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Send CV review comments\",\"due\":\"2026-12-08\",\"dueQuote\":\"by 2026-12-08\"}"
+        },
+        {
+          "id": "d06",
+          "group": "absolute",
+          "expected": "2026-12-03",
+          "due": "2026-12-03",
+          "rawDue": "2026-12-03",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Transfer plumber's bill\",\"due\":\"2026-12-03\",\"dueQuote\":\"on 3rd December\"}"
+        },
+        {
+          "id": "d07",
+          "group": "absolute",
+          "expected": "2026-12-07",
+          "due": "2026-12-07",
+          "rawDue": "2026-12-07",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Pay term fees on Dec 7\",\"due\":\"2026-12-07\",\"dueQuote\":\"Dec 7\"}"
+        },
+        {
+          "id": "d08",
+          "group": "absolute",
+          "expected": "2026-12-20",
+          "due": "2026-12-20",
+          "rawDue": "2026-12-20",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Book the hall for the reunion\",\"due\":\"2026-12-20\",\"dueQuote\":\"by 20 December\"}"
+        },
+        {
+          "id": "r01",
+          "group": "relative",
+          "expected": "2026-12-01",
+          "due": "2026-12-01",
+          "rawDue": "2026-12-01",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Call the electrician\",\"due\":\"2026-12-01\",\"dueQuote\":\"today\"}"
+        },
+        {
+          "id": "r02",
+          "group": "relative",
+          "expected": "2026-12-01",
+          "due": "2026-12-01",
+          "rawDue": "2026-12-01",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Send trip photos\",\"due\":\"2026-12-01\",\"dueQuote\":\"tonight\"}"
+        },
+        {
+          "id": "r03",
+          "group": "relative",
+          "expected": "2026-12-02",
+          "due": "2026-12-02",
+          "rawDue": "2026-12-02",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Share notes with Sana\",\"due\":\"2026-12-02\",\"dueQuote\":\"tomorrow\"}"
+        },
+        {
+          "id": "r04",
+          "group": "relative",
+          "expected": "2026-12-02",
+          "due": "2026-12-02",
+          "rawDue": "2026-12-02",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Do the PR review\",\"due\":\"2026-12-02\",\"dueQuote\":\"Kal pakka kar dunga\"}"
+        },
+        {
+          "id": "r05",
+          "group": "relative",
+          "expected": "2026-12-03",
+          "due": "2026-12-03",
+          "rawDue": "2026-12-03",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Book tickets\",\"due\":\"2026-12-03\",\"dueQuote\":\"Parso tak book kar dunga\"}"
+        },
+        {
+          "id": "r06",
+          "group": "relative",
+          "expected": "2026-12-04",
+          "due": "2026-12-04",
+          "rawDue": "2026-12-04",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Send the report by Friday\",\"due\":\"2026-12-04\",\"dueQuote\":\"by Friday\"}"
+        },
+        {
+          "id": "r07",
+          "group": "relative",
+          "expected": "2026-12-03",
+          "due": "2026-12-03",
+          "rawDue": "2026-12-03",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Confirm the place\",\"due\":\"2026-12-03\",\"dueQuote\":\"on Thursday\"}"
+        },
+        {
+          "id": "r08",
+          "group": "relative",
+          "expected": "2026-12-04",
+          "due": "2026-12-04",
+          "rawDue": "2026-12-04",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Send estimate for new module\",\"due\":\"2026-12-04\",\"dueQuote\":\"I'll have it to you in 3 days\"}"
+        },
+        {
+          "id": "r09",
+          "group": "relative",
+          "expected": "2026-12-15",
+          "due": "2026-12-15",
+          "rawDue": "2026-12-15",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Get loan papers signed\",\"due\":\"2026-12-15\",\"dueQuote\":\"in 2 weeks\"}"
+        },
+        {
+          "id": "r10",
+          "group": "relative",
+          "expected": "2026-12-01",
+          "due": "2026-12-01",
+          "rawDue": "2026-12-01",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Send my share of dinner bill\",\"due\":\"2026-12-01\",\"dueQuote\":\"by EOD\"}"
+        },
+        {
+          "id": "n01",
+          "group": "none",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Pick up medicines on the way back\",\"due\":null,\"dueQuote\":null}"
+        },
+        {
+          "id": "n02",
+          "group": "none",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Send the repository link to Karan\",\"due\":null,\"dueQuote\":null}"
+        },
+        {
+          "id": "n03",
+          "group": "none",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Ask landlord about the flat\",\"due\":null,\"dueQuote\":null}"
+        },
+        {
+          "id": "n04",
+          "group": "none",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Update the document\",\"due\":null,\"dueQuote\":null}"
+        },
+        {
+          "id": "n05",
+          "group": "none",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Find a good dentist for Zoya\",\"due\":null,\"dueQuote\":null}"
+        },
+        {
+          "id": "n06",
+          "group": "none",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Will check the car service\",\"due\":null,\"dueQuote\":null}"
+        },
+        {
+          "id": "n07",
+          "group": "none",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Return Leena's book\",\"due\":null,\"dueQuote\":null}"
+        },
+        {
+          "id": "n08",
+          "group": "none",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Bring tape and boxes for the move\",\"due\":null,\"dueQuote\":null}"
+        },
+        {
+          "id": "n09",
+          "group": "none",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Fix Safari login issue\",\"due\":null,\"dueQuote\":null}"
+        },
+        {
+          "id": "n10",
+          "group": "none",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Send Aditi the pasta recipe\",\"due\":null,\"dueQuote\":null}"
+        },
+        {
+          "id": "v01",
+          "group": "vague",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Send Goa photos soon\",\"due\":null,\"dueQuote\":null}"
+        },
+        {
+          "id": "v02",
+          "group": "vague",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Provide feedback on copy next week\",\"due\":null,\"dueQuote\":null}"
+        },
+        {
+          "id": "v03",
+          "group": "vague",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Will pay 2k from the trip soon\",\"due\":null,\"dueQuote\":null}"
+        },
+        {
+          "id": "v04",
+          "group": "vague",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Visit Bhavna after things settle down\",\"due\":null,\"dueQuote\":null}"
+        },
+        {
+          "id": "v05",
+          "group": "vague",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Send draft after returning from Pune\",\"due\":null,\"dueQuote\":null}"
+        },
+        {
+          "id": "v06",
+          "group": "vague",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Pay course fees next month\",\"due\":null,\"dueQuote\":\"next month\"}"
+        },
+        {
+          "id": "v07",
+          "group": "vague",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Set up catch-up after holidays\",\"due\":null,\"dueQuote\":null}"
+        },
+        {
+          "id": "v08",
+          "group": "vague",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Review Tanvi's blog post\",\"due\":null,\"dueQuote\":null}"
+        },
+        {
+          "id": "x01",
+          "group": "distractor",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Pay the unpaid invoice\",\"due\":null,\"dueQuote\":null}"
+        },
+        {
+          "id": "x02",
+          "group": "distractor",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Share the notes\",\"due\":null,\"dueQuote\":null}"
+        },
+        {
+          "id": "x03",
+          "group": "distractor",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Pick up order 1206\",\"due\":null,\"dueQuote\":null}"
+        },
+        {
+          "id": "x04",
+          "group": "distractor",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Check the bill for mistake\",\"due\":null,\"dueQuote\":null}"
+        },
+        {
+          "id": "x05",
+          "group": "distractor",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Forward the 2025 tax papers\",\"due\":null,\"dueQuote\":null}"
+        },
+        {
+          "id": "x06",
+          "group": "distractor",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"send Mom a gift\",\"due\":null,\"dueQuote\":null}"
+        },
+        {
+          "id": "x07",
+          "group": "distractor",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Renew gym membership\",\"due\":null,\"dueQuote\":null}"
+        },
+        {
+          "id": "x08",
+          "group": "distractor",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Call Sneha back\",\"due\":null,\"dueQuote\":null}"
+        },
+        {
+          "id": "x09",
+          "group": "distractor",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Pay the 28 Nov invoice\",\"due\":null,\"dueQuote\":null}"
+        },
+        {
+          "id": "x10",
+          "group": "distractor",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Share meeting notes\",\"due\":null,\"dueQuote\":null}"
+        }
+      ],
+      "usage": [
+        {
+          "inputTokens": 203,
+          "outputTokens": 32,
+          "thinkingTokens": 174
+        },
+        {
+          "inputTokens": 204,
+          "outputTokens": 40,
+          "thinkingTokens": 441
+        },
+        {
+          "inputTokens": 207,
+          "outputTokens": 34,
+          "thinkingTokens": 311
+        },
+        {
+          "inputTokens": 205,
+          "outputTokens": 31,
+          "thinkingTokens": 246
+        },
+        {
+          "inputTokens": 208,
+          "outputTokens": 38,
+          "thinkingTokens": 288
+        },
+        {
+          "inputTokens": 205,
+          "outputTokens": 35,
+          "thinkingTokens": 220
+        },
+        {
+          "inputTokens": 199,
+          "outputTokens": 36,
+          "thinkingTokens": 346
+        },
+        {
+          "inputTokens": 205,
+          "outputTokens": 36,
+          "thinkingTokens": 343
+        },
+        {
+          "inputTokens": 197,
+          "outputTokens": 30,
+          "thinkingTokens": 163
+        },
+        {
+          "inputTokens": 198,
+          "outputTokens": 31,
+          "thinkingTokens": 222
+        },
+        {
+          "inputTokens": 198,
+          "outputTokens": 32,
+          "thinkingTokens": 308
+        },
+        {
+          "inputTokens": 198,
+          "outputTokens": 36,
+          "thinkingTokens": 208
+        },
+        {
+          "inputTokens": 201,
+          "outputTokens": 35,
+          "thinkingTokens": 240
+        },
+        {
+          "inputTokens": 200,
+          "outputTokens": 33,
+          "thinkingTokens": 238
+        },
+        {
+          "inputTokens": 198,
+          "outputTokens": 31,
+          "thinkingTokens": 220
+        },
+        {
+          "inputTokens": 204,
+          "outputTokens": 40,
+          "thinkingTokens": 362
+        },
+        {
+          "inputTokens": 203,
+          "outputTokens": 34,
+          "thinkingTokens": 231
+        },
+        {
+          "inputTokens": 202,
+          "outputTokens": 35,
+          "thinkingTokens": 203
+        },
+        {
+          "inputTokens": 202,
+          "outputTokens": 32,
+          "thinkingTokens": 89
+        },
+        {
+          "inputTokens": 199,
+          "outputTokens": 29,
+          "thinkingTokens": 146
+        },
+        {
+          "inputTokens": 205,
+          "outputTokens": 27,
+          "thinkingTokens": 181
+        },
+        {
+          "inputTokens": 198,
+          "outputTokens": 25,
+          "thinkingTokens": 94
+        },
+        {
+          "inputTokens": 200,
+          "outputTokens": 29,
+          "thinkingTokens": 141
+        },
+        {
+          "inputTokens": 196,
+          "outputTokens": 27,
+          "thinkingTokens": 71
+        },
+        {
+          "inputTokens": 200,
+          "outputTokens": 27,
+          "thinkingTokens": 182
+        },
+        {
+          "inputTokens": 204,
+          "outputTokens": 29,
+          "thinkingTokens": 158
+        },
+        {
+          "inputTokens": 200,
+          "outputTokens": 26,
+          "thinkingTokens": 199
+        },
+        {
+          "inputTokens": 202,
+          "outputTokens": 28,
+          "thinkingTokens": 120
+        },
+        {
+          "inputTokens": 197,
+          "outputTokens": 26,
+          "thinkingTokens": 72
+        },
+        {
+          "inputTokens": 205,
+          "outputTokens": 28,
+          "thinkingTokens": 228
+        },
+        {
+          "inputTokens": 205,
+          "outputTokens": 31,
+          "thinkingTokens": 85
+        },
+        {
+          "inputTokens": 200,
+          "outputTokens": 29,
+          "thinkingTokens": 118
+        },
+        {
+          "inputTokens": 200,
+          "outputTokens": 28,
+          "thinkingTokens": 241
+        },
+        {
+          "inputTokens": 197,
+          "outputTokens": 28,
+          "thinkingTokens": 342
+        },
+        {
+          "inputTokens": 205,
+          "outputTokens": 28,
+          "thinkingTokens": 168
+        },
+        {
+          "inputTokens": 203,
+          "outputTokens": 28,
+          "thinkingTokens": 183
+        },
+        {
+          "inputTokens": 203,
+          "outputTokens": 26,
+          "thinkingTokens": 200
+        },
+        {
+          "inputTokens": 202,
+          "outputTokens": 25,
+          "thinkingTokens": 167
+        },
+        {
+          "inputTokens": 201,
+          "outputTokens": 28,
+          "thinkingTokens": 175
+        },
+        {
+          "inputTokens": 202,
+          "outputTokens": 31,
+          "thinkingTokens": 79
+        },
+        {
+          "inputTokens": 204,
+          "outputTokens": 29,
+          "thinkingTokens": 92
+        },
+        {
+          "inputTokens": 210,
+          "outputTokens": 26,
+          "thinkingTokens": 89
+        },
+        {
+          "inputTokens": 198,
+          "outputTokens": 25,
+          "thinkingTokens": 185
+        },
+        {
+          "inputTokens": 204,
+          "outputTokens": 26,
+          "thinkingTokens": 127
+        },
+        {
+          "inputTokens": 204,
+          "outputTokens": 28,
+          "thinkingTokens": 259
+        },
+        {
+          "inputTokens": 205,
+          "outputTokens": 25,
+          "thinkingTokens": 273
+        }
+      ],
+      "waitedMs": 87000
+    },
+    {
+      "setup": "phrase + my bot's parser",
+      "task": "phrase",
+      "grades": [
+        {
+          "id": "d01",
+          "group": "absolute",
+          "expected": "2026-12-05",
+          "due": "2026-12-05",
+          "rawDue": "2026-12-05",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Send invoice\",\"due\":\"2026-12-05\"}"
+        },
+        {
+          "id": "d02",
+          "group": "absolute",
+          "expected": "2026-12-10",
+          "due": "2026-12-10",
+          "rawDue": "2026-12-10",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Pay rent on the 10th\",\"due\":\"2026-12-10\"}"
+        },
+        {
+          "id": "d03",
+          "group": "absolute",
+          "expected": "2026-12-04",
+          "due": "2026-12-04",
+          "rawDue": "2026-12-04",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Send presentation deck to Meera\",\"due\":\"2026-12-04\"}"
+        },
+        {
+          "id": "d04",
+          "group": "absolute",
+          "expected": "2026-12-15",
+          "due": "2026-12-15",
+          "rawDue": "2026-12-15",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Send documents\",\"due\":\"2026-12-15\"}"
+        },
+        {
+          "id": "d05",
+          "group": "absolute",
+          "expected": "2026-12-08",
+          "due": "2026-12-08",
+          "rawDue": "2026-12-08",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Send comments on Anya's CV\",\"due\":\"2026-12-08\"}"
+        },
+        {
+          "id": "d06",
+          "group": "absolute",
+          "expected": "2026-12-03",
+          "due": "2026-12-03",
+          "rawDue": "2026-12-03",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Transfer plumber's bill\",\"due\":\"2026-12-03\"}"
+        },
+        {
+          "id": "d07",
+          "group": "absolute",
+          "expected": "2026-12-07",
+          "due": "2026-12-07",
+          "rawDue": "2026-12-07",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Pay term fees on Dec 7\",\"due\":\"2026-12-07\"}"
+        },
+        {
+          "id": "d08",
+          "group": "absolute",
+          "expected": "2026-12-20",
+          "due": "2026-12-20",
+          "rawDue": "2026-12-20",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Book the hall for reunion\",\"due\":\"2026-12-20\"}"
+        },
+        {
+          "id": "r01",
+          "group": "relative",
+          "expected": "2026-12-01",
+          "due": "2026-12-01",
+          "rawDue": "2026-12-01",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Call electrician\",\"due\":\"2026-12-01\"}"
+        },
+        {
+          "id": "r02",
+          "group": "relative",
+          "expected": "2026-12-01",
+          "due": null,
+          "rawDue": "2026-12-01T23:59:00+05:30",
+          "verdict": "missed",
+          "overdue": false,
+          "reply": "{\"text\":\"Send trip photos tonight\",\"due\":\"2026-12-01T23:59:00+05:30\"}"
+        },
+        {
+          "id": "r03",
+          "group": "relative",
+          "expected": "2026-12-02",
+          "due": "2026-12-02",
+          "rawDue": "2026-12-02",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Share notes with Sana\",\"due\":\"2026-12-02\"}"
+        },
+        {
+          "id": "r04",
+          "group": "relative",
+          "expected": "2026-12-02",
+          "due": "2026-12-02",
+          "rawDue": "2026-12-02",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Do PR review\",\"due\":\"2026-12-02\"}"
+        },
+        {
+          "id": "r05",
+          "group": "relative",
+          "expected": "2026-12-03",
+          "due": "2026-12-03",
+          "rawDue": "2026-12-03",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Book tickets by 3 Dec 2026\",\"due\":\"2026-12-03\"}"
+        },
+        {
+          "id": "r06",
+          "group": "relative",
+          "expected": "2026-12-04",
+          "due": "2026-12-04",
+          "rawDue": "2026-12-04",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Send the report\",\"due\":\"2026-12-04\"}"
+        },
+        {
+          "id": "r07",
+          "group": "relative",
+          "expected": "2026-12-03",
+          "due": "2026-12-03",
+          "rawDue": "2026-12-03",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Confirm lunch place\",\"due\":\"2026-12-03\"}"
+        },
+        {
+          "id": "r08",
+          "group": "relative",
+          "expected": "2026-12-04",
+          "due": "2026-12-04",
+          "rawDue": "2026-12-04",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Send estimate for new module\",\"due\":\"2026-12-04\"}"
+        },
+        {
+          "id": "r09",
+          "group": "relative",
+          "expected": "2026-12-15",
+          "due": "2026-12-15",
+          "rawDue": "2026-12-15",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Sign the loan papers\",\"due\":\"2026-12-15\"}"
+        },
+        {
+          "id": "r10",
+          "group": "relative",
+          "expected": "2026-12-01",
+          "due": "2026-12-01",
+          "rawDue": "2026-12-01",
+          "verdict": "right date",
+          "overdue": false,
+          "reply": "{\"text\":\"Send my share of dinner bill\",\"due\":\"2026-12-01\"}"
+        },
+        {
+          "id": "n01",
+          "group": "none",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Bring medicines on the way back\",\"due\":null}"
+        },
+        {
+          "id": "n02",
+          "group": "none",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Send the repo link to Karan\",\"due\":null}"
+        },
+        {
+          "id": "n03",
+          "group": "none",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Ask landlord about the flat\",\"due\":null}"
+        },
+        {
+          "id": "n04",
+          "group": "none",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Update the document\",\"due\":null}"
+        },
+        {
+          "id": "n05",
+          "group": "none",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Find Zoya a good dentist\",\"due\":null}"
+        },
+        {
+          "id": "n06",
+          "group": "none",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Will check the car service\",\"due\":null}"
+        },
+        {
+          "id": "n07",
+          "group": "none",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Return Leena's book\",\"due\":null}"
+        },
+        {
+          "id": "n08",
+          "group": "none",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Bring tape and boxes for Sam's move\",\"due\":null}"
+        },
+        {
+          "id": "n09",
+          "group": "none",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Fix Safari login issue\",\"due\":null}"
+        },
+        {
+          "id": "n10",
+          "group": "none",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Send pasta recipe to Aditi\",\"due\":null}"
+        },
+        {
+          "id": "v01",
+          "group": "vague",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Send Goa photos soon\",\"due\":null}"
+        },
+        {
+          "id": "v02",
+          "group": "vague",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Provide feedback to Meera next week\",\"due\":null}"
+        },
+        {
+          "id": "v03",
+          "group": "vague",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Pay the 2k from the trip soon\",\"due\":null}"
+        },
+        {
+          "id": "v04",
+          "group": "vague",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Visit Bhavna after things settle down\",\"due\":null}"
+        },
+        {
+          "id": "v05",
+          "group": "vague",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Send draft after returning from Pune\",\"due\":null}"
+        },
+        {
+          "id": "v06",
+          "group": "vague",
+          "expected": null,
+          "due": "2027-01-01",
+          "rawDue": "2027-01-01",
+          "verdict": "invented",
+          "overdue": false,
+          "reply": "{\"text\":\"Pay course fees next month\",\"due\":\"2027-01-01\"}"
+        },
+        {
+          "id": "v07",
+          "group": "vague",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Set up catch-up after the holidays\",\"due\":null}"
+        },
+        {
+          "id": "v08",
+          "group": "vague",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Review Tanvi's blog post\",\"due\":null}"
+        },
+        {
+          "id": "x01",
+          "group": "distractor",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Pay the unpaid invoice dated 28 Nov\",\"due\":null}"
+        },
+        {
+          "id": "x02",
+          "group": "distractor",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Share the notes\",\"due\":null}"
+        },
+        {
+          "id": "x03",
+          "group": "distractor",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Pick up order 1206 from bakery\",\"due\":null}"
+        },
+        {
+          "id": "x04",
+          "group": "distractor",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Check the 25/11 bill for errors\",\"due\":null}"
+        },
+        {
+          "id": "x05",
+          "group": "distractor",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Forward 2025 tax papers\",\"due\":null}"
+        },
+        {
+          "id": "x06",
+          "group": "distractor",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Send Mom a birthday gift\",\"due\":null}"
+        },
+        {
+          "id": "x07",
+          "group": "distractor",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Renew gym membership\",\"due\":null}"
+        },
+        {
+          "id": "x08",
+          "group": "distractor",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Call Sneha back\",\"due\":null}"
+        },
+        {
+          "id": "x09",
+          "group": "distractor",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Pay the 28 Nov invoice\",\"due\":null}"
+        },
+        {
+          "id": "x10",
+          "group": "distractor",
+          "expected": null,
+          "due": null,
+          "rawDue": null,
+          "verdict": "right null",
+          "overdue": false,
+          "reply": "{\"text\":\"Share meeting notes with Ravi\",\"due\":null}"
+        }
+      ],
+      "usage": [
+        {
+          "inputTokens": 175,
+          "outputTokens": 24,
+          "thinkingTokens": 185
+        },
+        {
+          "inputTokens": 176,
+          "outputTokens": 29,
+          "thinkingTokens": 177
+        },
+        {
+          "inputTokens": 179,
+          "outputTokens": 28,
+          "thinkingTokens": 150
+        },
+        {
+          "inputTokens": 177,
+          "outputTokens": 24,
+          "thinkingTokens": 127
+        },
+        {
+          "inputTokens": 180,
+          "outputTokens": 29,
+          "thinkingTokens": 116
+        },
+        {
+          "inputTokens": 177,
+          "outputTokens": 26,
+          "thinkingTokens": 147
+        },
+        {
+          "inputTokens": 171,
+          "outputTokens": 29,
+          "thinkingTokens": 183
+        },
+        {
+          "inputTokens": 177,
+          "outputTokens": 27,
+          "thinkingTokens": 159
+        },
+        {
+          "inputTokens": 169,
+          "outputTokens": 24,
+          "thinkingTokens": 149
+        },
+        {
+          "inputTokens": 170,
+          "outputTokens": 36,
+          "thinkingTokens": 264
+        },
+        {
+          "inputTokens": 170,
+          "outputTokens": 26,
+          "thinkingTokens": 215
+        },
+        {
+          "inputTokens": 170,
+          "outputTokens": 25,
+          "thinkingTokens": 226
+        },
+        {
+          "inputTokens": 173,
+          "outputTokens": 31,
+          "thinkingTokens": 256
+        },
+        {
+          "inputTokens": 172,
+          "outputTokens": 25,
+          "thinkingTokens": 186
+        },
+        {
+          "inputTokens": 170,
+          "outputTokens": 25,
+          "thinkingTokens": 166
+        },
+        {
+          "inputTokens": 176,
+          "outputTokens": 27,
+          "thinkingTokens": 281
+        },
+        {
+          "inputTokens": 175,
+          "outputTokens": 26,
+          "thinkingTokens": 179
+        },
+        {
+          "inputTokens": 174,
+          "outputTokens": 28,
+          "thinkingTokens": 251
+        },
+        {
+          "inputTokens": 174,
+          "outputTokens": 23,
+          "thinkingTokens": 98
+        },
+        {
+          "inputTokens": 171,
+          "outputTokens": 24,
+          "thinkingTokens": 82
+        },
+        {
+          "inputTokens": 177,
+          "outputTokens": 22,
+          "thinkingTokens": 77
+        },
+        {
+          "inputTokens": 170,
+          "outputTokens": 20,
+          "thinkingTokens": 97
+        },
+        {
+          "inputTokens": 172,
+          "outputTokens": 23,
+          "thinkingTokens": 103
+        },
+        {
+          "inputTokens": 168,
+          "outputTokens": 22,
+          "thinkingTokens": 111
+        },
+        {
+          "inputTokens": 172,
+          "outputTokens": 22,
+          "thinkingTokens": 76
+        },
+        {
+          "inputTokens": 176,
+          "outputTokens": 25,
+          "thinkingTokens": 100
+        },
+        {
+          "inputTokens": 172,
+          "outputTokens": 21,
+          "thinkingTokens": 103
+        },
+        {
+          "inputTokens": 174,
+          "outputTokens": 23,
+          "thinkingTokens": 96
+        },
+        {
+          "inputTokens": 169,
+          "outputTokens": 21,
+          "thinkingTokens": 96
+        },
+        {
+          "inputTokens": 177,
+          "outputTokens": 24,
+          "thinkingTokens": 212
+        },
+        {
+          "inputTokens": 177,
+          "outputTokens": 26,
+          "thinkingTokens": 150
+        },
+        {
+          "inputTokens": 172,
+          "outputTokens": 24,
+          "thinkingTokens": 198
+        },
+        {
+          "inputTokens": 172,
+          "outputTokens": 23,
+          "thinkingTokens": 176
+        },
+        {
+          "inputTokens": 169,
+          "outputTokens": 27,
+          "thinkingTokens": 238
+        },
+        {
+          "inputTokens": 177,
+          "outputTokens": 24,
+          "thinkingTokens": 106
+        },
+        {
+          "inputTokens": 175,
+          "outputTokens": 23,
+          "thinkingTokens": 266
+        },
+        {
+          "inputTokens": 175,
+          "outputTokens": 25,
+          "thinkingTokens": 203
+        },
+        {
+          "inputTokens": 174,
+          "outputTokens": 20,
+          "thinkingTokens": 145
+        },
+        {
+          "inputTokens": 173,
+          "outputTokens": 28,
+          "thinkingTokens": 78
+        },
+        {
+          "inputTokens": 174,
+          "outputTokens": 26,
+          "thinkingTokens": 72
+        },
+        {
+          "inputTokens": 176,
+          "outputTokens": 23,
+          "thinkingTokens": 77
+        },
+        {
+          "inputTokens": 182,
+          "outputTokens": 22,
+          "thinkingTokens": 174
+        },
+        {
+          "inputTokens": 170,
+          "outputTokens": 23,
+          "thinkingTokens": 127
+        },
+        {
+          "inputTokens": 176,
+          "outputTokens": 21,
+          "thinkingTokens": 118
+        },
+        {
+          "inputTokens": 176,
+          "outputTokens": 23,
+          "thinkingTokens": 120
+        },
+        {
+          "inputTokens": 177,
+          "outputTokens": 22,
+          "thinkingTokens": 93
+        }
+      ],
+      "waitedMs": 90000
+    }
+  ]
+}

@@ -46,3 +46,35 @@ npm run summary -- results/<run>.json [more runs]
   - **error:** the call failed.
 - **Already overdue:** a wrong or invented date earlier than 1 December 2026. In my assistant that promise would show as overdue the moment it was saved.
 - **Rate limits:** on a 429 the client waits for Groq's `retry-after` (capped at 90 seconds) and retries up to six times, as in the earlier demos. Every request times out after 60 seconds. A call that still fails is counted as an error and the run goes on.
+
+The cases, setups, parser and grader were committed (`0c06918`) before the first real run, and none of them changed after it.
+
+## Results
+
+`results/sample-run-2026-12-01-groq-gpt-oss-120b-{1,2,3}.json`: three runs on `openai/gpt-oss-120b` through Groq, 184 calls each, no errors. Runs 1 and 2 waited between 3 and 4 minutes in total on rate limits; run 3 waited about 47 minutes, almost all of it in the last setup, and every call then succeeded.
+
+| Setup | Right dates, runs 1 / 2 / 3 (of 18) | Wrong dates | Missed dates | Right nulls (of 28) | Invented dates | Already overdue | Dropped by code |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| date required | 18 / 18 / 18 | 0 / 0 / 0 | 0 / 0 / 0 | 1 / 2 / 1 | 27 / 26 / 27 | 0 / 0 / 0 | 0 / 0 / 0 |
+| date or null | 18 / 18 / 18 | 0 / 0 / 0 | 0 / 0 / 0 | 27 / 25 / 27 | 1 / 3 / 1 | 0 / 0 / 0 | 0 / 0 / 0 |
+| date or null + quote check | 18 / 18 / 18 | 0 / 0 / 0 | 0 / 0 / 0 | 28 / 25 / 27 | 0 / 3 / 1 | 0 / 1 / 0 | 0 / 0 / 0 |
+| phrase + my bot's parser | 17 / 18 / 18 | 0 / 0 / 0 | 1 / 0 / 0 | 27 / 28 / 27 | 1 / 0 / 1 | 0 / 0 / 0 | 0 / 0 / 0 |
+
+Right answers by group, runs 1 / 2 / 3:
+
+| Group | date required | date or null | date or null + quote check | phrase + my bot's parser |
+| :--- | :--- | :--- | :--- | :--- |
+| absolute (8) | 8 / 8 / 8 | 8 / 8 / 8 | 8 / 8 / 8 | 8 / 8 / 8 |
+| relative (10) | 10 / 10 / 10 | 10 / 10 / 10 | 10 / 10 / 10 | 9 / 10 / 10 |
+| none (10) | 0 / 0 / 0 | 10 / 9 / 10 | 10 / 10 / 10 | 10 / 10 / 10 |
+| vague (8) | 1 / 2 / 1 | 7 / 6 / 7 | 8 / 6 / 7 | 7 / 8 / 7 |
+| distractor (10) | 0 / 0 / 0 | 10 / 10 / 10 | 10 / 9 / 10 | 10 / 10 / 10 |
+
+- **Every setup got every real date right**, Hinglish, `15/12` and relative days included, except one miss described below. The differences are all in the 28 chats with no due date.
+- **A required date is mostly today.** Asked for a date every time, the model gave one for 26 or 27 of the 28 chats with none. 66 of those 80 invented dates were 1 December, today: the medicines, the repo link, the dentist, the 28 Nov invoice, the call back. The rest turned vague words into dates: `sometime next week` became 8, 11 or 13 December, `next month` became 31 January or 1 January, `after the holidays` 27 December or 2 January, `early next week` 7 December, and "Mom's birthday was on the 29th" made the gift due on 29 December in runs 1 and 2. The only chat it left empty in every run was "I'll come once things settle down".
+- **Allowing null removed almost all of them.** Between 1 and 3 per run were left, all but one from vague words: `early next week` became 7 or 9 December in all three runs, `next month` became 1 January once, and "Haan, I'll pick them up" became today once.
+- **The quote check dropped nothing.** Every date the model kept came with a quote that was really in my own message: 58 dates over three runs. The invented ones quoted `next month`, `early next week` and, once, `28 Nov` from "Got the 28 Nov invoice, I'll pay it", which made the payment due on 28 November, three days before it was promised. The check proves where the words came from, not that they are a due date.
+- **My bot's parser almost never saw a phrase.** The prompt asks for "a due date or time if mentioned", and the model answered with a `YYYY-MM-DD` date 55 times in three runs and a phrase only once: `2026-12-01T23:59:00+05:30` for "Sending them tonight", which the parser does not read, so that real date was missed. Because the model had already turned `early next week` and `next month` into dates, the parser accepted them like any other date. Its fail closed rule only helps when the model passes the words through. This demo gives the model today's date in the system prompt; my bot's prompt does not state it, which may change how often it converts. I have not tested that.
+- **Already overdue** happened once: the `28 Nov` quote above.
+
+Token use per setup per run was about 8,000 to 9,300 input tokens, 1,100 to 1,400 output tokens and 6,700 to 9,400 thinking tokens. The quote check costs the most because it asks for one more field.
