@@ -1,0 +1,13 @@
+{
+  "name": "null-beats-a-guess",
+  "private": true,
+  "type": "module",
+  "description": "Due dates extracted from synthetic WhatsApp promises under four setups: a date required, a date or null, a date or null with a quote check, and a phrase turned into a date by my assistant's own parser. Invented, wrong and missed dates are scored in code. Companion to a Shipping with AI article.",
+  "engines": { "node": ">=23.6" },
+  "scripts": {
+    "eval": "node --env-file-if-exists=.env src/run.ts",
+    "eval:offline": "node src/run.ts --offline",
+    "summary": "node src/summary.ts",
+    "test": "node --test \"test/**/*.test.ts\""
+  }
+}

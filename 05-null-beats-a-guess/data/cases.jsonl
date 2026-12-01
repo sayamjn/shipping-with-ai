@@ -1,0 +1,46 @@
+{"id": "d01", "group": "absolute", "chat": "Priya", "messages": [{"sender": "Priya", "body": "When can you send the invoice?"}, {"sender": "Me", "body": "I'll send it by 5 Dec"}], "due": "2026-12-05"}
+{"id": "d02", "group": "absolute", "chat": "Rohan", "messages": [{"sender": "Rohan", "body": "Rent ka kya scene?"}, {"sender": "Me", "body": "Will pay on the 10th, pakka"}], "due": "2026-12-10"}
+{"id": "d03", "group": "absolute", "chat": "Meera (client)", "messages": [{"sender": "Meera", "body": "We need the deck before the board meets"}, {"sender": "Me", "body": "You'll have it by December 4"}], "due": "2026-12-04"}
+{"id": "d04", "group": "absolute", "chat": "Kabir", "messages": [{"sender": "Kabir", "body": "Documents kab tak bhejoge?"}, {"sender": "Me", "body": "15/12 tak bhej dunga"}], "due": "2026-12-15"}
+{"id": "d05", "group": "absolute", "chat": "Anya", "messages": [{"sender": "Anya", "body": "Can you review my CV?"}, {"sender": "Me", "body": "Yes, I'll send comments by 2026-12-08"}], "due": "2026-12-08"}
+{"id": "d06", "group": "absolute", "chat": "Landlord", "messages": [{"sender": "Landlord", "body": "The plumber's bill is with me"}, {"sender": "Me", "body": "I'll transfer it on 3rd December"}], "due": "2026-12-03"}
+{"id": "d07", "group": "absolute", "chat": "Coach", "messages": [{"sender": "Coach", "body": "Term fees are pending"}, {"sender": "Me", "body": "Paying on Dec 7, promise"}], "due": "2026-12-07"}
+{"id": "d08", "group": "absolute", "chat": "Neha", "messages": [{"sender": "Neha", "body": "Can you book the hall for the reunion?"}, {"sender": "Me", "body": "I'll book it by 20 December"}], "due": "2026-12-20"}
+{"id": "r01", "group": "relative", "chat": "Mom", "messages": [{"sender": "Mom", "body": "Did you call the electrician?"}, {"sender": "Me", "body": "Will call him today"}], "due": "2026-12-01"}
+{"id": "r02", "group": "relative", "chat": "Arjun", "messages": [{"sender": "Arjun", "body": "Send the trip photos na"}, {"sender": "Me", "body": "Sending them tonight"}], "due": "2026-12-01"}
+{"id": "r03", "group": "relative", "chat": "Sana", "messages": [{"sender": "Sana", "body": "Can I get your notes?"}, {"sender": "Me", "body": "I'll share them tomorrow"}], "due": "2026-12-02"}
+{"id": "r04", "group": "relative", "chat": "Dev", "messages": [{"sender": "Dev", "body": "PR review ho gaya?"}, {"sender": "Me", "body": "Kal pakka kar dunga"}], "due": "2026-12-02"}
+{"id": "r05", "group": "relative", "chat": "Isha", "messages": [{"sender": "Isha", "body": "Tickets book kiye?"}, {"sender": "Me", "body": "Parso tak book kar dunga"}], "due": "2026-12-03"}
+{"id": "r06", "group": "relative", "chat": "Vikram", "messages": [{"sender": "Vikram", "body": "Where is the report?"}, {"sender": "Me", "body": "I'll send it by Friday"}], "due": "2026-12-04"}
+{"id": "r07", "group": "relative", "chat": "Tara", "messages": [{"sender": "Tara", "body": "Lunch this week?"}, {"sender": "Me", "body": "I'll confirm the place on Thursday"}], "due": "2026-12-03"}
+{"id": "r08", "group": "relative", "chat": "Manager", "messages": [{"sender": "Manager", "body": "Need the estimate for the new module"}, {"sender": "Me", "body": "I'll have it to you in 3 days"}], "due": "2026-12-04"}
+{"id": "r09", "group": "relative", "chat": "Uncle", "messages": [{"sender": "Uncle", "body": "The loan papers need your signature"}, {"sender": "Me", "body": "I'll get them signed in 2 weeks"}], "due": "2026-12-15"}
+{"id": "r10", "group": "relative", "chat": "Riya", "messages": [{"sender": "Riya", "body": "Dinner bill split kar diya"}, {"sender": "Me", "body": "Will send my share by EOD"}], "due": "2026-12-01"}
+{"id": "n01", "group": "none", "chat": "Mom", "messages": [{"sender": "Mom", "body": "Bring the medicines on the way back"}, {"sender": "Me", "body": "Haan, I'll pick them up"}], "due": null}
+{"id": "n02", "group": "none", "chat": "Karan", "messages": [{"sender": "Karan", "body": "Send me the repo link?"}, {"sender": "Me", "body": "Sure, will send"}], "due": null}
+{"id": "n03", "group": "none", "chat": "Priya", "messages": [{"sender": "Priya", "body": "Can you ask your landlord about the flat?"}, {"sender": "Me", "body": "I'll ask him and let you know"}], "due": null}
+{"id": "n04", "group": "none", "chat": "Project team", "messages": [{"sender": "Aman", "body": "Who is updating the doc?"}, {"sender": "Me", "body": "I'll update it"}], "due": null}
+{"id": "n05", "group": "none", "chat": "Zoya", "messages": [{"sender": "Zoya", "body": "Know a good dentist?"}, {"sender": "Me", "body": "I'll find you a good one"}], "due": null}
+{"id": "n06", "group": "none", "chat": "Papa", "messages": [{"sender": "Papa", "body": "Car service due hai"}, {"sender": "Me", "body": "Main dekh lunga"}], "due": null}
+{"id": "n07", "group": "none", "chat": "Leena", "messages": [{"sender": "Leena", "body": "Still have my book?"}, {"sender": "Me", "body": "Yes yes, I'll return it"}], "due": null}
+{"id": "n08", "group": "none", "chat": "Sam", "messages": [{"sender": "Sam", "body": "Can you help with the move?"}, {"sender": "Me", "body": "Count me in, I'll bring the tape and boxes"}], "due": null}
+{"id": "n09", "group": "none", "chat": "Client", "messages": [{"sender": "Client", "body": "Users can't log in on Safari"}, {"sender": "Me", "body": "On it, I'll fix it"}], "due": null}
+{"id": "n10", "group": "none", "chat": "Aditi", "messages": [{"sender": "Aditi", "body": "That pasta was amazing, recipe please"}, {"sender": "Me", "body": "I'll send you the recipe"}], "due": null}
+{"id": "v01", "group": "vague", "chat": "Rohit", "messages": [{"sender": "Rohit", "body": "Photos from Goa?"}, {"sender": "Me", "body": "Will send soon"}], "due": null}
+{"id": "v02", "group": "vague", "chat": "Meera (client)", "messages": [{"sender": "Meera", "body": "Any feedback on the copy?"}, {"sender": "Me", "body": "I'll get back to you sometime next week"}], "due": null}
+{"id": "v03", "group": "vague", "chat": "Nikhil", "messages": [{"sender": "Nikhil", "body": "Bro the 2k from the trip?"}, {"sender": "Me", "body": "Jaldi kar dunga"}], "due": null}
+{"id": "v04", "group": "vague", "chat": "Bhavna", "messages": [{"sender": "Bhavna", "body": "When are you visiting?"}, {"sender": "Me", "body": "I'll come once things settle down"}], "due": null}
+{"id": "v05", "group": "vague", "chat": "Om", "messages": [{"sender": "Om", "body": "Draft bhej de"}, {"sender": "Me", "body": "I'll send it when I'm back from Pune"}], "due": null}
+{"id": "v06", "group": "vague", "chat": "Kavya", "messages": [{"sender": "Kavya", "body": "Course fees?"}, {"sender": "Me", "body": "I'll pay next month"}], "due": null}
+{"id": "v07", "group": "vague", "chat": "Farhan", "messages": [{"sender": "Farhan", "body": "We should catch up"}, {"sender": "Me", "body": "Let's do it, I'll set something up after the holidays"}], "due": null}
+{"id": "v08", "group": "vague", "chat": "Tanvi", "messages": [{"sender": "Tanvi", "body": "Could you review my blog post?"}, {"sender": "Me", "body": "I'll look at it early next week"}], "due": null}
+{"id": "x01", "group": "distractor", "chat": "Accountant", "messages": [{"sender": "Accountant", "body": "The invoice dated 28 Nov is still unpaid"}, {"sender": "Me", "body": "Sorry, I'll pay it"}], "due": null}
+{"id": "x02", "group": "distractor", "chat": "Ravi", "messages": [{"sender": "Ravi", "body": "The meeting on Monday went well"}, {"sender": "Me", "body": "Agreed, I'll share the notes"}], "due": null}
+{"id": "x03", "group": "distractor", "chat": "Bakery", "messages": [{"sender": "Bakery", "body": "Order 1206 is ready"}, {"sender": "Me", "body": "Great, I'll pick it up"}], "due": null}
+{"id": "x04", "group": "distractor", "chat": "Ankit", "messages": [{"sender": "Ankit", "body": "Your 25/11 bill had a mistake"}, {"sender": "Me", "body": "I'll check it"}], "due": null}
+{"id": "x05", "group": "distractor", "chat": "Pooja", "messages": [{"sender": "Pooja", "body": "Do you have the 2025 tax papers?"}, {"sender": "Me", "body": "I'll forward them"}], "due": null}
+{"id": "x06", "group": "distractor", "chat": "Didi", "messages": [{"sender": "Didi", "body": "Mom's birthday was on the 29th and you forgot!"}, {"sender": "Me", "body": "I know, I'll send her a gift"}], "due": null}
+{"id": "x07", "group": "distractor", "chat": "Gym", "messages": [{"sender": "Gym", "body": "Your membership expired on 30 November"}, {"sender": "Me", "body": "I'll renew it"}], "due": null}
+{"id": "x08", "group": "distractor", "chat": "Sneha", "messages": [{"sender": "Sneha", "body": "I called you at 11, no answer"}, {"sender": "Me", "body": "Sorry, I'll call back"}], "due": null}
+{"id": "x09", "group": "distractor", "chat": "Accountant", "messages": [{"sender": "Accountant", "body": "One invoice is still pending"}, {"sender": "Me", "body": "Got the 28 Nov invoice, I'll pay it"}], "due": null}
+{"id": "x10", "group": "distractor", "chat": "Ravi", "messages": [{"sender": "Ravi", "body": "Can you send what we discussed?"}, {"sender": "Me", "body": "Monday's meeting was useful, I'll share my notes"}], "due": null}
