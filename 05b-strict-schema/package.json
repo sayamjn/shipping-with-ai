@@ -1,0 +1,13 @@
+{
+  "name": "strict-schema",
+  "private": true,
+  "type": "module",
+  "description": "The 46 synthetic chats from 05-null-beats-a-guess, answered under Groq's JSON schema strict mode: a required string due date, a required string or null, and the same with a prompt that also allows null. Invented, wrong and missed dates are scored in code. Follow up to a Shipping with AI article.",
+  "engines": { "node": ">=23.6" },
+  "scripts": {
+    "eval": "node --env-file-if-exists=.env src/run.ts",
+    "eval:offline": "node src/run.ts --offline",
+    "summary": "node src/summary.ts",
+    "test": "node --test \"test/**/*.test.ts\""
+  }
+}
