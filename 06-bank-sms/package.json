@@ -1,0 +1,18 @@
+{
+  "name": "bank-sms",
+  "private": true,
+  "type": "module",
+  "description": "60 synthetic Indian bank, card, wallet and UPI SMS, read by a rule based parser (transaction-sms-parser, MIT, by Saurabh Gupta), by two LLMs under Groq's strict JSON schema mode, by the LLMs with checks in code, and by the parser with an LLM fallback. Scored in code against hand labels. Companion code for a Shipping with AI article.",
+  "engines": {
+    "node": ">=23.6"
+  },
+  "scripts": {
+    "eval": "node --env-file-if-exists=.env src/run.ts",
+    "eval:offline": "node src/run.ts --offline",
+    "summary": "node src/summary.ts",
+    "test": "node --test \"test/**/*.test.ts\""
+  },
+  "dependencies": {
+    "transaction-sms-parser": "3.3.3"
+  }
+}
