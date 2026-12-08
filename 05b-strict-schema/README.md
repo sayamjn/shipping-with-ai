@@ -54,4 +54,26 @@ npm run summary -- results/<run>.json [more runs]
 
 ## Results
 
-No real run yet.
+`results/sample-run-2026-12-07-groq-gpt-oss-120b-1.json`, `results/sample-run-2026-12-08-groq-gpt-oss-120b-2.json` and `results/sample-run-2026-12-08-groq-gpt-oss-120b-3.json`: three runs on `openai/gpt-oss-120b` through Groq, run 1 on 7 December and runs 2 and 3 on 8 December, 138 calls each, no errors. Each run waited between 5 and 6 minutes in total on rate limits. Two earlier attempts on 7 December stalled on Groq's daily token limit and saved nothing.
+
+| Setup | Right dates, runs 1 / 2 / 3 (of 18) | Wrong dates | Missed dates | Right nulls (of 28) | Invented dates | Already overdue | Errors |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| strict string | 18 / 18 / 18 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 28 / 28 / 28 | 1 / 1 / 1 | 0 / 0 / 0 |
+| strict string or null | 18 / 18 / 18 | 0 / 0 / 0 | 0 / 0 / 0 | 22 / 22 / 22 | 6 / 6 / 6 | 1 / 1 / 1 | 0 / 0 / 0 |
+| strict string or null + prompt allows null | 18 / 18 / 18 | 0 / 0 / 0 | 0 / 0 / 0 | 26 / 26 / 25 | 2 / 2 / 3 | 0 / 0 / 0 | 0 / 0 / 0 |
+
+Right answers by group, runs 1 / 2 / 3:
+
+| Group | strict string | strict string or null | strict string or null + prompt allows null |
+| :--- | :--- | :--- | :--- |
+| absolute (8) | 8 / 8 / 8 | 8 / 8 / 8 | 8 / 8 / 8 |
+| relative (10) | 10 / 10 / 10 | 10 / 10 / 10 | 10 / 10 / 10 |
+| none (10) | 0 / 0 / 0 | 10 / 10 / 10 | 10 / 10 / 10 |
+| vague (8) | 0 / 0 / 0 | 5 / 5 / 5 | 6 / 6 / 5 |
+| distractor (10) | 0 / 0 / 0 | 7 / 7 / 7 | 10 / 10 / 10 |
+
+- **Every setup got every real date right in every run.** The differences are all in the 28 chats with no due date.
+- **A strict string is a date every time.** With `due` typed as a string, the model gave a date for all 28 chats with none, in all three runs: 84 of 84, against 80 of 84 for demo 05's prompt that required a date. 22, 21 and 22 of the 28 were 1 December, the date in the prompt. `next month` became 1 January in every run, and "Got the 28 Nov invoice, I'll pay it" became 28 November, already overdue.
+- **The nullable schema alone left the same six every run:** `sometime next week`, `next month`, `early next week`, the gift after "Mom's birthday was on the 29th", the gym renewal after "Your membership expired on 30 November", and the 28 Nov invoice.
+- **Adding the null clause to the prompt fixed all three distractors in every run.** Left: `early next week` as 7 December in all three runs, `next month` as 1 January in runs 1 and 3, and `sometime next week` as 7 December in runs 2 and 3. 7 of 84 in total, against 5 of 84 for demo 05's prompt that allowed null without strict mode, on a different day.
+- **Strict mode guaranteed the shape:** no reply failed to parse and no call errored. It did not stop invented values; whether the model may answer null still depends on the schema's types and the prompt's words.

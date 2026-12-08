@@ -13,3 +13,4 @@ Each folder is a small, runnable experiment behind one article. Data is syntheti
 | [`03c-sense-prompt`](03c-sense-prompt) | Follow up: a prompt that may skip a wrong sense entry, and the tokens of four word lookups |
 | [`04-injection-is-permissions`](04-injection-is-permissions) | Prompt injection is a permissions problem |
 | [`05-null-beats-a-guess`](05-null-beats-a-guess) | A missing date beats a guessed one |
+| [`05b-strict-schema`](05b-strict-schema) | Follow up: the same due dates under Groq's strict JSON schema mode |
