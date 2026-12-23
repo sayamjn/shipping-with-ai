@@ -16,7 +16,7 @@ Its README's sample output shows the balance as the amount of a ₹2000 debit. O
 
 ## The cases
 
-`data/cases.jsonl`: 58 SMS in English, each labelled by hand, with real bank, card and wallet names in the style of their usual SMS. Most of the banks are on the parser's tested list; SBI, PNB and Canara Bank are not.
+`data/cases.jsonl`: 58 SMS in English, each labelled by hand, with real bank, card and wallet names in the style of their usual SMS. Most of the banks are on the parser's tested list; SBI, PNB, Canara Bank, SBI Card and Google Pay are not.
 
 | Group | SMS | What's in it |
 | :--- | ---: | :--- |
@@ -25,7 +25,7 @@ Its README's sample output shows the balance as the amount of a ₹2000 debit. O
 | card | 8 | credit and debit card spends, some with the available limit |
 | transfer | 6 | ATM, NEFT, IMPS, ECS, interest |
 | wallet | 4 | Paytm, Amazon Pay, LazyPay, Simpl |
-| tricky | 10 | refunds, a reversal, cashback, `1,25,000.00`, `₹`, `INR 75`, a card bill paid from a bank account, a cash deposit |
+| tricky | 10 | a refund, a reversal, a UPI payment that went through after a delay, two cashbacks, `1,25,000.00`, `₹`, `INR 75`, a card bill paid from a bank account, a cash deposit |
 | not a transaction | 12 | OTP, money request, upcoming autopay, EMI due, offer, balance alert, declined, failed, statement, loan offer, mandate created, cheque returned |
 
 Each label has `type` (debit, credit or null), `amount`, `account` (digits), `balance` (available balance or limit), `counterparty` (one or more accepted spellings, where null can be one of them) and `reference`. A non transaction is labelled with a null type and nothing else. Tests check that every labelled value appears in its SMS.
@@ -39,7 +39,7 @@ Every UPI ID in the cases has a dot in its name (`ravi.kumar@okicici`), which is
 1. **parser:** `transaction-sms-parser` alone.
 2. **gpt-oss-120b** and **gpt-oss-20b:** each model alone, on Groq, with a strict JSON schema (`src/prompt.ts`): every field nullable, the type an enum of `debit`, `credit` or null, and the prompt saying null is allowed (the lesson from [`05b`](../05b-strict-schema)). Both models are on Groq's strict mode list (read on 8 December 2026 at https://console.groq.com/docs/structured-outputs). No temperature or reasoning effort is set, so both run on Groq's defaults. The prompt asks for null when the SMS "does not report money that has already moved", without listing kinds of SMS.
 3. **+ checks:** the same answers, with the amount, balance, account and reference kept only if they appear in the SMS (`src/checks.ts`). No extra calls. The check is loose where digits repeat: an account's last four digits can also appear inside a reference.
-4. **parser, then model + checks:** the parser's answer, unless it has no type or no amount; then the checked model answer for that SMS. No extra calls; the table counts how many SMS would have needed the model. This can't remove a phantom transaction, because the parser's phantoms come with a type and an amount.
+4. **parser, then model + checks:** the parser's answer, unless it has no type or no amount; then the checked model answer for that SMS. No extra calls; the table counts how many SMS would have needed the model. Here it can't remove a phantom transaction, because all of the parser's phantoms came with a type and an amount.
 
 Setups 3 and 4 are built from the same run's model answers, so each run makes 116 calls: 58 SMS for each model.
 
@@ -93,7 +93,7 @@ Other fields right, on the 46 transactions, runs 1 / 2 / 3:
 | gpt-oss-20b + checks | 46 / 46 / 46 | 46 / 45 / 46 | 40 / 41 / 41 | 42 / 44 / 45 |
 | parser, then gpt-oss-20b + checks | 45 / 45 / 45 | 42 / 42 / 42 | 17 / 17 / 17 | 33 / 33 / 33 |
 
-The parser's counterparty count is low partly because it removes every `x` from an SMS before reading it, which breaks the `@okaxis` and `@axl` UPI IDs in `c05`, `u10` and `x07`; that is upstream issue [#28](https://github.com/saurabhgupta050890/transaction-sms-parser/issues/28). The models' counterparty misses are mostly SMS whose label allows only null (`t01`, `t06`, `w02`, `x04`, `x09`, `x10`, `x12`), where a model named the bank, ATM, card or wallet instead, such as "federal bank" for an interest credit or "hdfc bank atm" for a cash deposit.
+The parser's counterparty count is low for two reasons. It looks for a merchant only after "vpa" or a reference word, so it names none on the card SMS. And its UPI ID pattern has no dot, so it cuts every dotted ID short; every ID in these cases has a dot, which costs it 5 (`u05`, `u08`, `c06`, `c08`, `x05`). Upstream issue [#28](https://github.com/saurabhgupta050890/transaction-sms-parser/issues/28) reports another cleanup step that removes every `x` and every "is " and breaks `@okaxis` and `@axl` IDs (`c05`, `u10`, `x07`), but keeping the `x` alone recovers none of these. Run on edited copies of its code: 12 as it is, 17 with dots allowed, 18 with both. The models' counterparty misses are mostly SMS whose label allows only null (`t01`, `t06`, `w02`, `x04`, `x09`, `x10`, `x12`), where a model named the bank, ATM, card or wallet instead, such as "federal bank" for an interest credit or "hdfc bank atm" for a cash deposit.
 
 Right by group, runs 1 / 2 / 3:
 
@@ -121,7 +121,7 @@ Tokens and rate limit waits, runs 1 / 2 / 3:
   - A spend on an HSBC card "used for" INR 1,180 (`k07`) misses the `used at` pattern. The parser turns "Credit Card" into `c_card` before it looks, so the credit it finds is the one in "Available credit limit".
 
   Checking credit words first is not the fix it looks like: run on the parser's own processed text, it fixes `x01`, `x04` and `x10` and breaks two right debits, `u03` and `u09` ("debited … credited to" the payee). Three of the 12 (`x01`, `x04`, `x07`) are the SMS written against rules I had read; set aside, it was right on 34 of 43.
-- **Both models were right on 45 or 46 of 46 and left every non transaction empty but one.** gpt-oss-120b returned no type for `w03` ("Rs.349 spent at ZOMATO using LazyPay. Total due: Rs.1,028…") in runs 1 and 3. That one is arguable: it is a pay later spend, and the prompt defines a debit as money that "has already left my account, card or wallet". It is the whole gap between the two models. gpt-oss-20b recorded the upcoming Netflix autopay (`n03`, "will be debited… on 10-12-26") as a debit in run 1. The small model did as well as the large one here.
-- **The checks in code changed no money answer.** They changed two values across the three runs: gpt-oss-20b twice wrote the string `"NULL"` as a reference (`n06` in run 1, `x12` in run 3), and the checks turned it into a real null. Only `x12` is scored, since `n06` is not a transaction. Every other amount, account and reference the models gave appears in its SMS.
+- **Both models were right on 45 or 46 of 46 and left every non transaction empty but one.** gpt-oss-120b returned no type for `w03` ("Rs.349 spent at ZOMATO using LazyPay. Total due: Rs.1,028…") in runs 1 and 3. That one is arguable: it is a pay later spend, and the prompt defines a debit as money that "has already left my account, card or wallet". It is the whole gap between the two models. gpt-oss-20b recorded the upcoming Netflix autopay (`n03`, "will be debited… on 10-12-26") as a debit in run 1. On the money answers, the small model did as well as the large one here.
+- **The checks in code changed no money answer.** They changed two values across the three runs: gpt-oss-20b twice wrote the string `"null"` as a reference (`n06` in run 1, `x12` in run 3), and the checks turned it into a real null. Only `x12` is scored, since `n06` is not a transaction. Every other amount, account and reference the models gave appears in its SMS.
 - **Parser first, LLM as fallback, fixed the 7 misses but none of the rest.** The fallback runs only when the parser has no type or no amount, so its 5 wrong directions and 9 phantom transactions came through unchanged. It would have called the model for 10 of 58 SMS: its 7 misses and 3 non transactions it had rightly left empty. (This setup reuses the model runs, so it made no calls of its own.)
 - **Cost:** each model used 31,440 input tokens a run, plus about 2,700 output and 15,000 thinking tokens.
