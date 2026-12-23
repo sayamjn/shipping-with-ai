@@ -1,0 +1,2636 @@
+{
+  "startedAt": "2026-12-10T13:59:21.038Z",
+  "parser": "transaction-sms-parser 3.3.3",
+  "cases": 58,
+  "transactions": 46,
+  "parserAnswers": [
+    {
+      "id": "u01",
+      "extraction": {
+        "type": null,
+        "amount": "250.00",
+        "account": "1234",
+        "balance": null,
+        "counterparty": null,
+        "reference": "634212345601"
+      }
+    },
+    {
+      "id": "u02",
+      "extraction": {
+        "type": "debit",
+        "amount": null,
+        "account": "5678",
+        "balance": null,
+        "counterparty": "no",
+        "reference": null
+      }
+    },
+    {
+      "id": "u03",
+      "extraction": {
+        "type": "debit",
+        "amount": "1450.00",
+        "account": "902",
+        "balance": null,
+        "counterparty": null,
+        "reference": "634212345603"
+      }
+    },
+    {
+      "id": "u04",
+      "extraction": {
+        "type": "debit",
+        "amount": "340.00",
+        "account": "3311",
+        "balance": null,
+        "counterparty": "p2m634212345604quickride",
+        "reference": null
+      }
+    },
+    {
+      "id": "u05",
+      "extraction": {
+        "type": null,
+        "amount": "799.00",
+        "account": "4410",
+        "balance": null,
+        "counterparty": "store@okhdfcbank",
+        "reference": "634212345605"
+      }
+    },
+    {
+      "id": "u06",
+      "extraction": {
+        "type": null,
+        "amount": "2000.00",
+        "account": "1234",
+        "balance": null,
+        "counterparty": null,
+        "reference": "634212345606"
+      }
+    },
+    {
+      "id": "u07",
+      "extraction": {
+        "type": "debit",
+        "amount": "560.00",
+        "account": "7781",
+        "balance": null,
+        "counterparty": "meena.s@oksbi",
+        "reference": null
+      }
+    },
+    {
+      "id": "u08",
+      "extraction": {
+        "type": "debit",
+        "amount": "1200.00",
+        "account": "2290",
+        "balance": "23456.70",
+        "counterparty": "flat9@ybl",
+        "reference": "634212345608"
+      }
+    },
+    {
+      "id": "u09",
+      "extraction": {
+        "type": "debit",
+        "amount": "85.00",
+        "account": "6612",
+        "balance": null,
+        "counterparty": "juicecorner.raj@paytm",
+        "reference": null
+      }
+    },
+    {
+      "id": "u10",
+      "extraction": {
+        "type": null,
+        "amount": "49.00",
+        "account": "4410",
+        "balance": null,
+        "counterparty": null,
+        "reference": "634212345610"
+      }
+    },
+    {
+      "id": "c01",
+      "extraction": {
+        "type": "credit",
+        "amount": "500.00",
+        "account": "1234",
+        "balance": null,
+        "counterparty": "ravi.kumar@okicici",
+        "reference": null
+      }
+    },
+    {
+      "id": "c02",
+      "extraction": {
+        "type": "credit",
+        "amount": "1500.00",
+        "account": "5678",
+        "balance": null,
+        "counterparty": "no",
+        "reference": null
+      }
+    },
+    {
+      "id": "c03",
+      "extraction": {
+        "type": "credit",
+        "amount": "3200.00",
+        "account": "902",
+        "balance": null,
+        "counterparty": null,
+        "reference": "634212345613"
+      }
+    },
+    {
+      "id": "c04",
+      "extraction": {
+        "type": "credit",
+        "amount": "750.00",
+        "account": "3311",
+        "balance": null,
+        "counterparty": "p2a634212345614sneha",
+        "reference": null
+      }
+    },
+    {
+      "id": "c05",
+      "extraction": {
+        "type": "credit",
+        "amount": "1000.00",
+        "account": "4410",
+        "balance": null,
+        "counterparty": null,
+        "reference": "634212345615"
+      }
+    },
+    {
+      "id": "c06",
+      "extraction": {
+        "type": "credit",
+        "amount": "260.00",
+        "account": "2290",
+        "balance": "23716.70",
+        "counterparty": "d@ybl",
+        "reference": "634212345616"
+      }
+    },
+    {
+      "id": "c07",
+      "extraction": {
+        "type": "credit",
+        "amount": "5000.00",
+        "account": "7781",
+        "balance": null,
+        "counterparty": "dad.sharma@oksbi",
+        "reference": null
+      }
+    },
+    {
+      "id": "c08",
+      "extraction": {
+        "type": "credit",
+        "amount": "400.00",
+        "account": "8820",
+        "balance": "9120.40",
+        "counterparty": "p@okhdfcbank",
+        "reference": "634212345618"
+      }
+    },
+    {
+      "id": "k01",
+      "extraction": {
+        "type": "debit",
+        "amount": "1299.00",
+        "account": "4321",
+        "balance": null,
+        "counterparty": null,
+        "reference": null
+      }
+    },
+    {
+      "id": "k02",
+      "extraction": {
+        "type": "debit",
+        "amount": "640.00",
+        "account": "7742",
+        "balance": null,
+        "counterparty": null,
+        "reference": null
+      }
+    },
+    {
+      "id": "k03",
+      "extraction": {
+        "type": "debit",
+        "amount": "2150.00",
+        "account": "5519",
+        "balance": null,
+        "counterparty": null,
+        "reference": null
+      }
+    },
+    {
+      "id": "k04",
+      "extraction": {
+        "type": "debit",
+        "amount": "2450.00",
+        "account": "8834",
+        "balance": null,
+        "counterparty": null,
+        "reference": null
+      }
+    },
+    {
+      "id": "k05",
+      "extraction": {
+        "type": "debit",
+        "amount": "899.00",
+        "account": "6620",
+        "balance": "14210.55",
+        "counterparty": null,
+        "reference": null
+      }
+    },
+    {
+      "id": "k06",
+      "extraction": {
+        "type": "debit",
+        "amount": "3999.00",
+        "account": "2207",
+        "balance": null,
+        "counterparty": null,
+        "reference": null
+      }
+    },
+    {
+      "id": "k07",
+      "extraction": {
+        "type": "credit",
+        "amount": "1180.00",
+        "account": "9031",
+        "balance": "64820.00",
+        "counterparty": null,
+        "reference": null
+      }
+    },
+    {
+      "id": "k08",
+      "extraction": {
+        "type": "debit",
+        "amount": "455.00",
+        "account": "390",
+        "balance": "39545.00",
+        "counterparty": null,
+        "reference": null
+      }
+    },
+    {
+      "id": "t01",
+      "extraction": {
+        "type": null,
+        "amount": "5000.00",
+        "account": "1234",
+        "balance": "12345.67",
+        "counterparty": null,
+        "reference": null
+      }
+    },
+    {
+      "id": "t02",
+      "extraction": {
+        "type": "credit",
+        "amount": "85000.00",
+        "account": "3311",
+        "balance": "102345.67",
+        "counterparty": null,
+        "reference": null
+      }
+    },
+    {
+      "id": "t03",
+      "extraction": {
+        "type": "debit",
+        "amount": "10000.00",
+        "account": "902",
+        "balance": "4512.30",
+        "counterparty": "no",
+        "reference": null
+      }
+    },
+    {
+      "id": "t04",
+      "extraction": {
+        "type": "debit",
+        "amount": "25000.00",
+        "account": "5678",
+        "balance": null,
+        "counterparty": null,
+        "reference": null
+      }
+    },
+    {
+      "id": "t05",
+      "extraction": {
+        "type": "debit",
+        "amount": "1499.00",
+        "account": "4410",
+        "balance": "8711.20",
+        "counterparty": null,
+        "reference": null
+      }
+    },
+    {
+      "id": "t06",
+      "extraction": {
+        "type": "credit",
+        "amount": "312.45",
+        "account": "7781",
+        "balance": "20134.88",
+        "counterparty": null,
+        "reference": null
+      }
+    },
+    {
+      "id": "w01",
+      "extraction": {
+        "type": "debit",
+        "amount": "120.00",
+        "account": null,
+        "balance": "880.00",
+        "counterparty": null,
+        "reference": null
+      }
+    },
+    {
+      "id": "w02",
+      "extraction": {
+        "type": "credit",
+        "amount": "500.00",
+        "account": null,
+        "balance": "1240.00",
+        "counterparty": null,
+        "reference": null
+      }
+    },
+    {
+      "id": "w03",
+      "extraction": {
+        "type": "debit",
+        "amount": "349.00",
+        "account": null,
+        "balance": null,
+        "counterparty": null,
+        "reference": null
+      }
+    },
+    {
+      "id": "w04",
+      "extraction": {
+        "type": "debit",
+        "amount": "2317.00",
+        "account": null,
+        "balance": null,
+        "counterparty": null,
+        "reference": null
+      }
+    },
+    {
+      "id": "n01",
+      "extraction": {
+        "type": "debit",
+        "amount": "1299.00",
+        "account": "321",
+        "balance": null,
+        "counterparty": null,
+        "reference": null
+      }
+    },
+    {
+      "id": "n02",
+      "extraction": {
+        "type": "debit",
+        "amount": "500.00",
+        "account": null,
+        "balance": null,
+        "counterparty": null,
+        "reference": null
+      }
+    },
+    {
+      "id": "n03",
+      "extraction": {
+        "type": "debit",
+        "amount": "649.00",
+        "account": "1234",
+        "balance": null,
+        "counterparty": null,
+        "reference": null
+      }
+    },
+    {
+      "id": "n04",
+      "extraction": {
+        "type": "debit",
+        "amount": "4250.00",
+        "account": "9876",
+        "balance": null,
+        "counterparty": null,
+        "reference": null
+      }
+    },
+    {
+      "id": "n05",
+      "extraction": {
+        "type": "debit",
+        "amount": "500.00",
+        "account": null,
+        "balance": null,
+        "counterparty": "payment",
+        "reference": null
+      }
+    },
+    {
+      "id": "n06",
+      "extraction": {
+        "type": null,
+        "amount": null,
+        "account": "5678",
+        "balance": "12345.67",
+        "counterparty": null,
+        "reference": null
+      }
+    },
+    {
+      "id": "n07",
+      "extraction": {
+        "type": "debit",
+        "amount": "1299.00",
+        "account": "7742",
+        "balance": null,
+        "counterparty": null,
+        "reference": null
+      }
+    },
+    {
+      "id": "n08",
+      "extraction": {
+        "type": "debit",
+        "amount": "250.00",
+        "account": "3311",
+        "balance": null,
+        "counterparty": "unded",
+        "reference": null
+      }
+    },
+    {
+      "id": "n09",
+      "extraction": {
+        "type": "debit",
+        "amount": "12450.00",
+        "account": "4321",
+        "balance": null,
+        "counterparty": null,
+        "reference": null
+      }
+    },
+    {
+      "id": "n10",
+      "extraction": {
+        "type": null,
+        "amount": "300000.00",
+        "account": null,
+        "balance": null,
+        "counterparty": null,
+        "reference": null
+      }
+    },
+    {
+      "id": "n11",
+      "extraction": {
+        "type": null,
+        "amount": "199.00",
+        "account": "2290",
+        "balance": null,
+        "counterparty": "autopay",
+        "reference": null
+      }
+    },
+    {
+      "id": "n12",
+      "extraction": {
+        "type": "debit",
+        "amount": "15000.00",
+        "account": "7781",
+        "balance": null,
+        "counterparty": null,
+        "reference": null
+      }
+    },
+    {
+      "id": "x01",
+      "extraction": {
+        "type": "debit",
+        "amount": "799.00",
+        "account": "1234",
+        "balance": null,
+        "counterparty": null,
+        "reference": null
+      }
+    },
+    {
+      "id": "x02",
+      "extraction": {
+        "type": "debit",
+        "amount": "1299.00",
+        "account": "7742",
+        "balance": null,
+        "counterparty": null,
+        "reference": null
+      }
+    },
+    {
+      "id": "x04",
+      "extraction": {
+        "type": "debit",
+        "amount": "2000.00",
+        "account": "4410",
+        "balance": "10711.20",
+        "counterparty": null,
+        "reference": null
+      }
+    },
+    {
+      "id": "x05",
+      "extraction": {
+        "type": "debit",
+        "amount": "300.00",
+        "account": "3311",
+        "balance": null,
+        "counterparty": "toys@okicici",
+        "reference": "634212345620"
+      }
+    },
+    {
+      "id": "x06",
+      "extraction": {
+        "type": "debit",
+        "amount": "125000.00",
+        "account": "3311",
+        "balance": "3456.10",
+        "counterparty": null,
+        "reference": null
+      }
+    },
+    {
+      "id": "x07",
+      "extraction": {
+        "type": "debit",
+        "amount": null,
+        "account": "2290",
+        "balance": null,
+        "counterparty": null,
+        "reference": "634212345621"
+      }
+    },
+    {
+      "id": "x08",
+      "extraction": {
+        "type": "debit",
+        "amount": "75.00",
+        "account": "1234",
+        "balance": null,
+        "counterparty": null,
+        "reference": "634212345622"
+      }
+    },
+    {
+      "id": "x09",
+      "extraction": {
+        "type": "debit",
+        "amount": "3000.00",
+        "account": "902",
+        "balance": "1512.30",
+        "counterparty": null,
+        "reference": null
+      }
+    },
+    {
+      "id": "x10",
+      "extraction": {
+        "type": "debit",
+        "amount": "25.00",
+        "account": null,
+        "balance": "1265.00",
+        "counterparty": null,
+        "reference": null
+      }
+    },
+    {
+      "id": "x12",
+      "extraction": {
+        "type": "credit",
+        "amount": "8000.00",
+        "account": "1234",
+        "balance": "20345.67",
+        "counterparty": null,
+        "reference": null
+      }
+    }
+  ],
+  "models": [
+    {
+      "model": "gpt-oss-120b",
+      "answers": [
+        {
+          "id": "u01",
+          "extraction": {
+            "type": "debit",
+            "amount": "250.00",
+            "account": "1234",
+            "balance": null,
+            "counterparty": "sharma tea stall",
+            "reference": "634212345601"
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"250.00\",\"account\":\"1234\",\"balance\":null,\"counterparty\":\"SHARMA TEA STALL\",\"reference\":\"634212345601\"}"
+        },
+        {
+          "id": "u02",
+          "extraction": {
+            "type": "debit",
+            "amount": "120.00",
+            "account": "5678",
+            "balance": null,
+            "counterparty": "sharma tea stall",
+            "reference": "634212345602"
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"120.00\",\"account\":\"X5678\",\"balance\":null,\"counterparty\":\"SHARMA TEA STALL\",\"reference\":\"634212345602\"}"
+        },
+        {
+          "id": "u03",
+          "extraction": {
+            "type": "debit",
+            "amount": "1450.00",
+            "account": "902",
+            "balance": null,
+            "counterparty": "green basket mart",
+            "reference": "634212345603"
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"1450.00\",\"account\":\"XX902\",\"balance\":null,\"counterparty\":\"GREEN BASKET MART\",\"reference\":\"634212345603\"}"
+        },
+        {
+          "id": "u04",
+          "extraction": {
+            "type": "debit",
+            "amount": "340.00",
+            "account": "3311",
+            "balance": null,
+            "counterparty": "quickride auto",
+            "reference": "634212345604"
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"340.00\",\"account\":\"XX3311\",\"balance\":null,\"counterparty\":\"QUICKRIDE AUTO\",\"reference\":\"634212345604\"}"
+        },
+        {
+          "id": "u05",
+          "extraction": {
+            "type": "debit",
+            "amount": "799.00",
+            "account": "4410",
+            "balance": null,
+            "counterparty": "bookhouse.store@okhdfcbank",
+            "reference": "634212345605"
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"799.00\",\"account\":\"X4410\",\"balance\":null,\"counterparty\":\"bookhouse.store@okhdfcbank\",\"reference\":\"634212345605\"}"
+        },
+        {
+          "id": "u06",
+          "extraction": {
+            "type": "debit",
+            "amount": "2000.00",
+            "account": "1234",
+            "balance": null,
+            "counterparty": "ankit verma",
+            "reference": "634212345606"
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"2000.00\",\"account\":\"1234\",\"balance\":null,\"counterparty\":\"ANKIT VERMA\",\"reference\":\"634212345606\"}"
+        },
+        {
+          "id": "u07",
+          "extraction": {
+            "type": "debit",
+            "amount": "560.00",
+            "account": "7781",
+            "balance": null,
+            "counterparty": "meena.s@oksbi",
+            "reference": "634212345607"
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"560.00\",\"account\":\"XX7781\",\"balance\":null,\"counterparty\":\"meena.s@oksbi\",\"reference\":\"634212345607\"}"
+        },
+        {
+          "id": "u08",
+          "extraction": {
+            "type": "debit",
+            "amount": "1200.00",
+            "account": "2290",
+            "balance": "23456.70",
+            "counterparty": "rentpay.flat9@ybl",
+            "reference": "634212345608"
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"1200.00\",\"account\":\"XXXXXX2290\",\"balance\":\"23456.70\",\"counterparty\":\"rentpay.flat9@ybl\",\"reference\":\"634212345608\"}"
+        },
+        {
+          "id": "u09",
+          "extraction": {
+            "type": "debit",
+            "amount": "85.00",
+            "account": "6612",
+            "balance": null,
+            "counterparty": "juicecorner.raj@paytm",
+            "reference": "634212345609"
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"85.00\",\"account\":\"XX6612\",\"balance\":null,\"counterparty\":\"juicecorner.raj@paytm\",\"reference\":\"634212345609\"}"
+        },
+        {
+          "id": "u10",
+          "extraction": {
+            "type": "debit",
+            "amount": "49.00",
+            "account": "4410",
+            "balance": null,
+            "counterparty": "metro.recharge@axl",
+            "reference": "634212345610"
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"49.00\",\"account\":\"X4410\",\"balance\":null,\"counterparty\":\"metro.recharge@axl\",\"reference\":\"634212345610\"}"
+        },
+        {
+          "id": "c01",
+          "extraction": {
+            "type": "credit",
+            "amount": "500.00",
+            "account": "1234",
+            "balance": null,
+            "counterparty": "ravi.kumar@okicici",
+            "reference": "634212345611"
+          },
+          "reply": "{\"type\":\"credit\",\"amount\":\"500.00\",\"account\":\"xx1234\",\"balance\":null,\"counterparty\":\"ravi.kumar@okicici\",\"reference\":\"634212345611\"}"
+        },
+        {
+          "id": "c02",
+          "extraction": {
+            "type": "credit",
+            "amount": "1500.00",
+            "account": "5678",
+            "balance": null,
+            "counterparty": null,
+            "reference": "634212345612"
+          },
+          "reply": "{\"type\":\"credit\",\"amount\":\"1500.00\",\"account\":\"X5678\",\"balance\":null,\"counterparty\":null,\"reference\":\"634212345612\"}"
+        },
+        {
+          "id": "c03",
+          "extraction": {
+            "type": "credit",
+            "amount": "3200.00",
+            "account": "902",
+            "balance": null,
+            "counterparty": "priya nair",
+            "reference": "634212345613ICICIBANK"
+          },
+          "reply": "{\"type\":\"credit\",\"amount\":\"3200.00\",\"account\":\"XX902\",\"balance\":null,\"counterparty\":\"PRIYA NAIR\",\"reference\":\"634212345613-ICICI Bank\"}"
+        },
+        {
+          "id": "c04",
+          "extraction": {
+            "type": "credit",
+            "amount": "750.00",
+            "account": "3311",
+            "balance": null,
+            "counterparty": "sneha gupta",
+            "reference": "634212345614"
+          },
+          "reply": "{\"type\":\"credit\",\"amount\":\"750.00\",\"account\":\"XX3311\",\"balance\":null,\"counterparty\":\"SNEHA GUPTA\",\"reference\":\"634212345614\"}"
+        },
+        {
+          "id": "c05",
+          "extraction": {
+            "type": "credit",
+            "amount": "1000.00",
+            "account": "4410",
+            "balance": null,
+            "counterparty": "arjun.m@okaxis",
+            "reference": "634212345615"
+          },
+          "reply": "{\"type\":\"credit\",\"amount\":\"1000.00\",\"account\":\"X4410\",\"balance\":null,\"counterparty\":\"arjun.m@okaxis\",\"reference\":\"634212345615\"}"
+        },
+        {
+          "id": "c06",
+          "extraction": {
+            "type": "credit",
+            "amount": "260.00",
+            "account": "2290",
+            "balance": "23716.70",
+            "counterparty": "rohan.d@ybl",
+            "reference": "634212345616"
+          },
+          "reply": "{\"type\":\"credit\",\"amount\":\"260.00\",\"account\":\"XXXXXX2290\",\"balance\":\"23716.70\",\"counterparty\":\"rohan.d@ybl\",\"reference\":\"634212345616\"}"
+        },
+        {
+          "id": "c07",
+          "extraction": {
+            "type": "credit",
+            "amount": "5000.00",
+            "account": "7781",
+            "balance": null,
+            "counterparty": "dad.sharma@oksbi",
+            "reference": "634212345617"
+          },
+          "reply": "{\"type\":\"credit\",\"amount\":\"5000.00\",\"account\":\"XX7781\",\"balance\":null,\"counterparty\":\"dad.sharma@oksbi\",\"reference\":\"634212345617\"}"
+        },
+        {
+          "id": "c08",
+          "extraction": {
+            "type": "credit",
+            "amount": "400.00",
+            "account": "8820",
+            "balance": "9120.40",
+            "counterparty": "kiran.p@okhdfcbank",
+            "reference": "634212345618"
+          },
+          "reply": "{\"type\":\"credit\",\"amount\":\"400.00\",\"account\":\"XXX8820\",\"balance\":\"9120.40\",\"counterparty\":\"kiran.p@okhdfcbank\",\"reference\":\"634212345618\"}"
+        },
+        {
+          "id": "k01",
+          "extraction": {
+            "type": "debit",
+            "amount": "1299.00",
+            "account": "4321",
+            "balance": null,
+            "counterparty": "amazon pay india",
+            "reference": null
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"1299.00\",\"account\":\"4321\",\"balance\":null,\"counterparty\":\"AMAZON PAY INDIA\",\"reference\":null}"
+        },
+        {
+          "id": "k02",
+          "extraction": {
+            "type": "debit",
+            "amount": "640.00",
+            "account": "7742",
+            "balance": "48360.00",
+            "counterparty": "swiggy",
+            "reference": null
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"640.00\",\"account\":\"XX7742\",\"balance\":\"48360.00\",\"counterparty\":\"SWIGGY\",\"reference\":null}"
+        },
+        {
+          "id": "k03",
+          "extraction": {
+            "type": "debit",
+            "amount": "2150.00",
+            "account": "5519",
+            "balance": null,
+            "counterparty": "reliance smart",
+            "reference": null
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"2150.00\",\"account\":\"5519\",\"balance\":null,\"counterparty\":\"RELIANCE SMART\",\"reference\":null}"
+        },
+        {
+          "id": "k04",
+          "extraction": {
+            "type": "debit",
+            "amount": "2450.00",
+            "account": "8834",
+            "balance": "97550.00",
+            "counterparty": "flipkart",
+            "reference": null
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"2450.00\",\"account\":\"8834\",\"balance\":\"97550.00\",\"counterparty\":\"FLIPKART\",\"reference\":null}"
+        },
+        {
+          "id": "k05",
+          "extraction": {
+            "type": "debit",
+            "amount": "899.00",
+            "account": "6620",
+            "balance": "14210.55",
+            "counterparty": "bookmyshow",
+            "reference": null
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"899.00\",\"account\":\"XX6620\",\"balance\":\"14210.55\",\"counterparty\":\"BOOKMYSHOW\",\"reference\":null}"
+        },
+        {
+          "id": "k06",
+          "extraction": {
+            "type": "debit",
+            "amount": "3999.00",
+            "account": "2207",
+            "balance": "112001.00",
+            "counterparty": "croma",
+            "reference": null
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"3999.00\",\"account\":\"2207\",\"balance\":\"112001.00\",\"counterparty\":\"CROMA\",\"reference\":null}"
+        },
+        {
+          "id": "k07",
+          "extraction": {
+            "type": "debit",
+            "amount": "1180.00",
+            "account": "9031",
+            "balance": "64820.00",
+            "counterparty": "uber india",
+            "reference": null
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"1180.00\",\"account\":\"9031\",\"balance\":\"64820.00\",\"counterparty\":\"UBER INDIA\",\"reference\":null}"
+        },
+        {
+          "id": "k08",
+          "extraction": {
+            "type": "debit",
+            "amount": "455.00",
+            "account": "3390",
+            "balance": "39545.00",
+            "counterparty": "zepto",
+            "reference": null
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"455.00\",\"account\":\"3390\",\"balance\":\"39545.00\",\"counterparty\":\"ZEPTO\",\"reference\":null}"
+        },
+        {
+          "id": "t01",
+          "extraction": {
+            "type": "debit",
+            "amount": "5000.00",
+            "account": "1234",
+            "balance": "12345.67",
+            "counterparty": "atm s1an1234",
+            "reference": null
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"5000.00\",\"account\":\"xx1234\",\"balance\":\"12345.67\",\"counterparty\":\"ATM S1AN1234\",\"reference\":null}"
+        },
+        {
+          "id": "t02",
+          "extraction": {
+            "type": "credit",
+            "amount": "85000.00",
+            "account": "3311",
+            "balance": "102345.67",
+            "counterparty": "acme tech pvt ltd",
+            "reference": "AXISN26335001234"
+          },
+          "reply": "{\"type\":\"credit\",\"amount\":\"85000.00\",\"account\":\"XX3311\",\"balance\":\"102345.67\",\"counterparty\":\"ACME TECH PVT LTD\",\"reference\":\"AXISN26335001234\"}"
+        },
+        {
+          "id": "t03",
+          "extraction": {
+            "type": "debit",
+            "amount": "10000.00",
+            "account": "902",
+            "balance": "4512.30",
+            "counterparty": "rajesh kumar",
+            "reference": "634212345619"
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"10000.00\",\"account\":\"XX902\",\"balance\":\"4512.30\",\"counterparty\":\"RAJESH KUMAR\",\"reference\":\"634212345619\"}"
+        },
+        {
+          "id": "t04",
+          "extraction": {
+            "type": "debit",
+            "amount": "25000.00",
+            "account": "5678",
+            "balance": null,
+            "counterparty": "mehta homes",
+            "reference": "SBIN226342001234"
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"25000.00\",\"account\":\"X5678\",\"balance\":null,\"counterparty\":\"MEHTA HOMES\",\"reference\":\"SBIN226342001234\"}"
+        },
+        {
+          "id": "t05",
+          "extraction": {
+            "type": "debit",
+            "amount": "1499.00",
+            "account": "4410",
+            "balance": "8711.20",
+            "counterparty": "insurance premium",
+            "reference": null
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"1499.00\",\"account\":\"X4410\",\"balance\":\"8711.20\",\"counterparty\":\"INSURANCE PREMIUM\",\"reference\":null}"
+        },
+        {
+          "id": "t06",
+          "extraction": {
+            "type": "credit",
+            "amount": "312.45",
+            "account": "7781",
+            "balance": "20134.88",
+            "counterparty": "federal bank",
+            "reference": null
+          },
+          "reply": "{\"type\":\"credit\",\"amount\":\"312.45\",\"account\":\"XX7781\",\"balance\":\"20134.88\",\"counterparty\":\"Federal Bank\",\"reference\":null}"
+        },
+        {
+          "id": "w01",
+          "extraction": {
+            "type": "debit",
+            "amount": "120.00",
+            "account": null,
+            "balance": "880.00",
+            "counterparty": "sharma tea stall",
+            "reference": "34567890123"
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"120.00\",\"account\":null,\"balance\":\"880.00\",\"counterparty\":\"Sharma Tea Stall\",\"reference\":\"34567890123\"}"
+        },
+        {
+          "id": "w02",
+          "extraction": {
+            "type": "credit",
+            "amount": "500.00",
+            "account": null,
+            "balance": "1240.00",
+            "counterparty": "amazon pay",
+            "reference": "AP2612081234"
+          },
+          "reply": "{\"type\":\"credit\",\"amount\":\"500.00\",\"account\":null,\"balance\":\"1240.00\",\"counterparty\":\"Amazon Pay\",\"reference\":\"AP2612081234\"}"
+        },
+        {
+          "id": "w03",
+          "extraction": {
+            "type": null,
+            "amount": "349.00",
+            "account": null,
+            "balance": null,
+            "counterparty": "zomato",
+            "reference": null
+          },
+          "reply": "{\"type\":null,\"amount\":\"349.00\",\"account\":null,\"balance\":null,\"counterparty\":\"ZOMATO\",\"reference\":null}"
+        },
+        {
+          "id": "w04",
+          "extraction": {
+            "type": "debit",
+            "amount": "2317.00",
+            "account": null,
+            "balance": null,
+            "counterparty": "simpl",
+            "reference": null
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"2317.00\",\"account\":null,\"balance\":null,\"counterparty\":\"Simpl\",\"reference\":null}"
+        },
+        {
+          "id": "n01",
+          "extraction": {
+            "type": null,
+            "amount": "1299.00",
+            "account": "4321",
+            "balance": null,
+            "counterparty": "amazon",
+            "reference": null
+          },
+          "reply": "{\"type\":null,\"amount\":\"1299.00\",\"account\":\"4321\",\"balance\":null,\"counterparty\":\"AMAZON\",\"reference\":null}"
+        },
+        {
+          "id": "n02",
+          "extraction": {
+            "type": null,
+            "amount": "500.00",
+            "account": null,
+            "balance": null,
+            "counterparty": "ravi.kumar@okicici",
+            "reference": null
+          },
+          "reply": "{\"type\":null,\"amount\":\"500.00\",\"account\":null,\"balance\":null,\"counterparty\":\"ravi.kumar@okicici\",\"reference\":null}"
+        },
+        {
+          "id": "n03",
+          "extraction": {
+            "type": null,
+            "amount": "649.00",
+            "account": "1234",
+            "balance": null,
+            "counterparty": "netflix",
+            "reference": null
+          },
+          "reply": "{\"type\":null,\"amount\":\"649.00\",\"account\":\"XX1234\",\"balance\":null,\"counterparty\":\"NETFLIX\",\"reference\":null}"
+        },
+        {
+          "id": "n04",
+          "extraction": {
+            "type": null,
+            "amount": null,
+            "account": "9876",
+            "balance": null,
+            "counterparty": null,
+            "reference": null
+          },
+          "reply": "{\"type\":null,\"amount\":null,\"account\":\"XX9876\",\"balance\":null,\"counterparty\":null,\"reference\":null}"
+        },
+        {
+          "id": "n05",
+          "extraction": {
+            "type": null,
+            "amount": null,
+            "account": null,
+            "balance": null,
+            "counterparty": null,
+            "reference": null
+          },
+          "reply": "{\"type\":null,\"amount\":null,\"account\":null,\"balance\":null,\"counterparty\":null,\"reference\":null}"
+        },
+        {
+          "id": "n06",
+          "extraction": {
+            "type": null,
+            "amount": null,
+            "account": "5678",
+            "balance": "12345.67",
+            "counterparty": null,
+            "reference": null
+          },
+          "reply": "{\"type\":null,\"amount\":null,\"account\":\"X5678\",\"balance\":\"12345.67\",\"counterparty\":null,\"reference\":null}"
+        },
+        {
+          "id": "n07",
+          "extraction": {
+            "type": null,
+            "amount": "1299.00",
+            "account": "7742",
+            "balance": null,
+            "counterparty": "amazon",
+            "reference": null
+          },
+          "reply": "{\"type\":null,\"amount\":\"1299.00\",\"account\":\"XX7742\",\"balance\":null,\"counterparty\":\"AMAZON\",\"reference\":null}"
+        },
+        {
+          "id": "n08",
+          "extraction": {
+            "type": null,
+            "amount": "250.00",
+            "account": "3311",
+            "balance": null,
+            "counterparty": "chai.stall@okaxis",
+            "reference": null
+          },
+          "reply": "{\"type\":null,\"amount\":\"250.00\",\"account\":\"XX3311\",\"balance\":null,\"counterparty\":\"chai.stall@okaxis\",\"reference\":null}"
+        },
+        {
+          "id": "n09",
+          "extraction": {
+            "type": null,
+            "amount": null,
+            "account": "4321",
+            "balance": null,
+            "counterparty": null,
+            "reference": null
+          },
+          "reply": "{\"type\":null,\"amount\":null,\"account\":\"XX4321\",\"balance\":null,\"counterparty\":null,\"reference\":null}"
+        },
+        {
+          "id": "n10",
+          "extraction": {
+            "type": null,
+            "amount": null,
+            "account": null,
+            "balance": null,
+            "counterparty": null,
+            "reference": null
+          },
+          "reply": "{\"type\":null,\"amount\":null,\"account\":null,\"balance\":null,\"counterparty\":null,\"reference\":null}"
+        },
+        {
+          "id": "n11",
+          "extraction": {
+            "type": null,
+            "amount": null,
+            "account": "2290",
+            "balance": null,
+            "counterparty": "spotify",
+            "reference": null
+          },
+          "reply": "{\"type\":null,\"amount\":null,\"account\":\"XX2290\",\"balance\":null,\"counterparty\":\"SPOTIFY\",\"reference\":null}"
+        },
+        {
+          "id": "n12",
+          "extraction": {
+            "type": null,
+            "amount": null,
+            "account": "7781",
+            "balance": null,
+            "counterparty": null,
+            "reference": null
+          },
+          "reply": "{\"type\":null,\"amount\":null,\"account\":\"XX7781\",\"balance\":null,\"counterparty\":null,\"reference\":null}"
+        },
+        {
+          "id": "x01",
+          "extraction": {
+            "type": "credit",
+            "amount": "799.00",
+            "account": "1234",
+            "balance": null,
+            "counterparty": "myntra",
+            "reference": null
+          },
+          "reply": "{\"type\":\"credit\",\"amount\":\"799.00\",\"account\":\"XX1234\",\"balance\":null,\"counterparty\":\"MYNTRA\",\"reference\":null}"
+        },
+        {
+          "id": "x02",
+          "extraction": {
+            "type": "credit",
+            "amount": "1299.00",
+            "account": "7742",
+            "balance": "49659.00",
+            "counterparty": "amazon",
+            "reference": null
+          },
+          "reply": "{\"type\":\"credit\",\"amount\":\"1299.00\",\"account\":\"XX7742\",\"balance\":\"49659.00\",\"counterparty\":\"AMAZON\",\"reference\":null}"
+        },
+        {
+          "id": "x04",
+          "extraction": {
+            "type": "credit",
+            "amount": "2000.00",
+            "account": "4410",
+            "balance": "10711.20",
+            "counterparty": null,
+            "reference": null
+          },
+          "reply": "{\"type\":\"credit\",\"amount\":\"2000.00\",\"account\":\"X4410\",\"balance\":\"10711.20\",\"counterparty\":null,\"reference\":null}"
+        },
+        {
+          "id": "x05",
+          "extraction": {
+            "type": "debit",
+            "amount": "300.00",
+            "account": "3311",
+            "balance": null,
+            "counterparty": "aarav.toys@okicici",
+            "reference": "634212345620"
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"300.00\",\"account\":\"XX3311\",\"balance\":null,\"counterparty\":\"aarav.toys@okicici\",\"reference\":\"634212345620\"}"
+        },
+        {
+          "id": "x06",
+          "extraction": {
+            "type": "debit",
+            "amount": "125000.00",
+            "account": "3311",
+            "balance": "3456.10",
+            "counterparty": "sunrise motors",
+            "reference": "AXISR52026120812345"
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"125000.00\",\"account\":\"XX3311\",\"balance\":\"3456.10\",\"counterparty\":\"SUNRISE MOTORS\",\"reference\":\"AXISR52026120812345\"}"
+        },
+        {
+          "id": "x07",
+          "extraction": {
+            "type": "debit",
+            "amount": "1050.00",
+            "account": "2290",
+            "balance": null,
+            "counterparty": "dhruv.k@okaxis",
+            "reference": "634212345621"
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"1050.00\",\"account\":\"XX2290\",\"balance\":null,\"counterparty\":\"dhruv.k@okaxis\",\"reference\":\"634212345621\"}"
+        },
+        {
+          "id": "x08",
+          "extraction": {
+            "type": "debit",
+            "amount": "75.00",
+            "account": "1234",
+            "balance": null,
+            "counterparty": "upi-metro recharge",
+            "reference": "634212345622"
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"75.00\",\"account\":\"1234\",\"balance\":null,\"counterparty\":\"UPI-METRO RECHARGE\",\"reference\":\"634212345622\"}"
+        },
+        {
+          "id": "x09",
+          "extraction": {
+            "type": "debit",
+            "amount": "3000.00",
+            "account": "902",
+            "balance": "1512.30",
+            "counterparty": "icici bank card xx7742",
+            "reference": null
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"3000.00\",\"account\":\"XX902\",\"balance\":\"1512.30\",\"counterparty\":\"ICICI Bank Card XX7742\",\"reference\":null}"
+        },
+        {
+          "id": "x10",
+          "extraction": {
+            "type": "credit",
+            "amount": "25.00",
+            "account": null,
+            "balance": "1265.00",
+            "counterparty": null,
+            "reference": null
+          },
+          "reply": "{\"type\":\"credit\",\"amount\":\"25.00\",\"account\":null,\"balance\":\"1265.00\",\"counterparty\":null,\"reference\":null}"
+        },
+        {
+          "id": "x12",
+          "extraction": {
+            "type": "credit",
+            "amount": "8000.00",
+            "account": "1234",
+            "balance": "20345.67",
+            "counterparty": null,
+            "reference": null
+          },
+          "reply": "{\"type\":\"credit\",\"amount\":\"8000.00\",\"account\":\"XX1234\",\"balance\":\"20345.67\",\"counterparty\":null,\"reference\":null}"
+        }
+      ],
+      "usage": [
+        {
+          "inputTokens": 558,
+          "outputTokens": 48,
+          "thinkingTokens": 270
+        },
+        {
+          "inputTokens": 551,
+          "outputTokens": 49,
+          "thinkingTokens": 284
+        },
+        {
+          "inputTokens": 554,
+          "outputTokens": 51,
+          "thinkingTokens": 340
+        },
+        {
+          "inputTokens": 562,
+          "outputTokens": 47,
+          "thinkingTokens": 400
+        },
+        {
+          "inputTokens": 551,
+          "outputTokens": 54,
+          "thinkingTokens": 181
+        },
+        {
+          "inputTokens": 557,
+          "outputTokens": 46,
+          "thinkingTokens": 181
+        },
+        {
+          "inputTokens": 549,
+          "outputTokens": 48,
+          "thinkingTokens": 278
+        },
+        {
+          "inputTokens": 559,
+          "outputTokens": 53,
+          "thinkingTokens": 281
+        },
+        {
+          "inputTokens": 558,
+          "outputTokens": 49,
+          "thinkingTokens": 280
+        },
+        {
+          "inputTokens": 548,
+          "outputTokens": 51,
+          "thinkingTokens": 183
+        },
+        {
+          "inputTokens": 545,
+          "outputTokens": 49,
+          "thinkingTokens": 246
+        },
+        {
+          "inputTokens": 528,
+          "outputTokens": 47,
+          "thinkingTokens": 231
+        },
+        {
+          "inputTokens": 537,
+          "outputTokens": 53,
+          "thinkingTokens": 270
+        },
+        {
+          "inputTokens": 562,
+          "outputTokens": 51,
+          "thinkingTokens": 418
+        },
+        {
+          "inputTokens": 536,
+          "outputTokens": 48,
+          "thinkingTokens": 221
+        },
+        {
+          "inputTokens": 554,
+          "outputTokens": 50,
+          "thinkingTokens": 231
+        },
+        {
+          "inputTokens": 544,
+          "outputTokens": 48,
+          "thinkingTokens": 198
+        },
+        {
+          "inputTokens": 559,
+          "outputTokens": 53,
+          "thinkingTokens": 276
+        },
+        {
+          "inputTokens": 558,
+          "outputTokens": 44,
+          "thinkingTokens": 206
+        },
+        {
+          "inputTokens": 558,
+          "outputTokens": 48,
+          "thinkingTokens": 237
+        },
+        {
+          "inputTokens": 546,
+          "outputTokens": 43,
+          "thinkingTokens": 235
+        },
+        {
+          "inputTokens": 555,
+          "outputTokens": 50,
+          "thinkingTokens": 266
+        },
+        {
+          "inputTokens": 543,
+          "outputTokens": 49,
+          "thinkingTokens": 328
+        },
+        {
+          "inputTokens": 553,
+          "outputTokens": 45,
+          "thinkingTokens": 226
+        },
+        {
+          "inputTokens": 542,
+          "outputTokens": 49,
+          "thinkingTokens": 260
+        },
+        {
+          "inputTokens": 527,
+          "outputTokens": 44,
+          "thinkingTokens": 193
+        },
+        {
+          "inputTokens": 546,
+          "outputTokens": 49,
+          "thinkingTokens": 325
+        },
+        {
+          "inputTokens": 557,
+          "outputTokens": 54,
+          "thinkingTokens": 269
+        },
+        {
+          "inputTokens": 553,
+          "outputTokens": 51,
+          "thinkingTokens": 199
+        },
+        {
+          "inputTokens": 543,
+          "outputTokens": 50,
+          "thinkingTokens": 301
+        },
+        {
+          "inputTokens": 539,
+          "outputTokens": 50,
+          "thinkingTokens": 290
+        },
+        {
+          "inputTokens": 534,
+          "outputTokens": 43,
+          "thinkingTokens": 274
+        },
+        {
+          "inputTokens": 526,
+          "outputTokens": 46,
+          "thinkingTokens": 203
+        },
+        {
+          "inputTokens": 526,
+          "outputTokens": 48,
+          "thinkingTokens": 331
+        },
+        {
+          "inputTokens": 529,
+          "outputTokens": 39,
+          "thinkingTokens": 382
+        },
+        {
+          "inputTokens": 513,
+          "outputTokens": 42,
+          "thinkingTokens": 94
+        },
+        {
+          "inputTokens": 537,
+          "outputTokens": 41,
+          "thinkingTokens": 236
+        },
+        {
+          "inputTokens": 537,
+          "outputTokens": 44,
+          "thinkingTokens": 246
+        },
+        {
+          "inputTokens": 541,
+          "outputTokens": 41,
+          "thinkingTokens": 260
+        },
+        {
+          "inputTokens": 536,
+          "outputTokens": 37,
+          "thinkingTokens": 229
+        },
+        {
+          "inputTokens": 524,
+          "outputTokens": 35,
+          "thinkingTokens": 93
+        },
+        {
+          "inputTokens": 526,
+          "outputTokens": 40,
+          "thinkingTokens": 264
+        },
+        {
+          "inputTokens": 524,
+          "outputTokens": 46,
+          "thinkingTokens": 245
+        },
+        {
+          "inputTokens": 538,
+          "outputTokens": 48,
+          "thinkingTokens": 215
+        },
+        {
+          "inputTokens": 537,
+          "outputTokens": 37,
+          "thinkingTokens": 210
+        },
+        {
+          "inputTokens": 531,
+          "outputTokens": 35,
+          "thinkingTokens": 138
+        },
+        {
+          "inputTokens": 531,
+          "outputTokens": 39,
+          "thinkingTokens": 305
+        },
+        {
+          "inputTokens": 527,
+          "outputTokens": 37,
+          "thinkingTokens": 292
+        },
+        {
+          "inputTokens": 533,
+          "outputTokens": 41,
+          "thinkingTokens": 234
+        },
+        {
+          "inputTokens": 539,
+          "outputTokens": 49,
+          "thinkingTokens": 303
+        },
+        {
+          "inputTokens": 538,
+          "outputTokens": 43,
+          "thinkingTokens": 310
+        },
+        {
+          "inputTokens": 542,
+          "outputTokens": 50,
+          "thinkingTokens": 231
+        },
+        {
+          "inputTokens": 554,
+          "outputTokens": 58,
+          "thinkingTokens": 286
+        },
+        {
+          "inputTokens": 541,
+          "outputTokens": 50,
+          "thinkingTokens": 257
+        },
+        {
+          "inputTokens": 534,
+          "outputTokens": 49,
+          "thinkingTokens": 265
+        },
+        {
+          "inputTokens": 549,
+          "outputTokens": 49,
+          "thinkingTokens": 239
+        },
+        {
+          "inputTokens": 523,
+          "outputTokens": 40,
+          "thinkingTokens": 201
+        },
+        {
+          "inputTokens": 538,
+          "outputTokens": 43,
+          "thinkingTokens": 182
+        }
+      ],
+      "waitedMs": 101000
+    },
+    {
+      "model": "gpt-oss-20b",
+      "answers": [
+        {
+          "id": "u01",
+          "extraction": {
+            "type": "debit",
+            "amount": "250.00",
+            "account": "1234",
+            "balance": null,
+            "counterparty": "sharma tea stall",
+            "reference": "634212345601"
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"250.00\",\"account\":\"*1234\",\"balance\":null,\"counterparty\":\"SHARMA TEA STALL\",\"reference\":\"634212345601\"}"
+        },
+        {
+          "id": "u02",
+          "extraction": {
+            "type": "debit",
+            "amount": "120.00",
+            "account": "5678",
+            "balance": null,
+            "counterparty": "sharma tea stall",
+            "reference": "634212345602"
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"120.00\",\"account\":\"X5678\",\"balance\":null,\"counterparty\":\"SHARMA TEA STALL\",\"reference\":\"634212345602\"}"
+        },
+        {
+          "id": "u03",
+          "extraction": {
+            "type": "debit",
+            "amount": "1450.00",
+            "account": "902",
+            "balance": null,
+            "counterparty": "green basket mart",
+            "reference": "634212345603"
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"1450.00\",\"account\":\"XX902\",\"balance\":null,\"counterparty\":\"GREEN BASKET MART\",\"reference\":\"634212345603\"}"
+        },
+        {
+          "id": "u04",
+          "extraction": {
+            "type": "debit",
+            "amount": "340.00",
+            "account": "3311",
+            "balance": null,
+            "counterparty": "quickride auto",
+            "reference": "634212345604"
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"340.00\",\"account\":\"XX3311\",\"balance\":null,\"counterparty\":\"QUICKRIDE AUTO\",\"reference\":\"634212345604\"}"
+        },
+        {
+          "id": "u05",
+          "extraction": {
+            "type": "debit",
+            "amount": "799.00",
+            "account": "4410",
+            "balance": null,
+            "counterparty": "bookhouse.store@okhdfcbank",
+            "reference": "634212345605"
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"799.00\",\"account\":\"X4410\",\"balance\":null,\"counterparty\":\"bookhouse.store@okhdfcbank\",\"reference\":\"634212345605\"}"
+        },
+        {
+          "id": "u06",
+          "extraction": {
+            "type": "debit",
+            "amount": "2000.00",
+            "account": "1234",
+            "balance": null,
+            "counterparty": "ankit verma",
+            "reference": "634212345606"
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"2000.00\",\"account\":\"*1234\",\"balance\":null,\"counterparty\":\"ANKIT VERMA\",\"reference\":\"634212345606\"}"
+        },
+        {
+          "id": "u07",
+          "extraction": {
+            "type": "debit",
+            "amount": "560.00",
+            "account": "7781",
+            "balance": null,
+            "counterparty": "vpa meena.s@oksbi",
+            "reference": "634212345607"
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"560.00\",\"account\":\"XX7781\",\"balance\":null,\"counterparty\":\"VPA meena.s@oksbi\",\"reference\":\"634212345607\"}"
+        },
+        {
+          "id": "u08",
+          "extraction": {
+            "type": "debit",
+            "amount": "1200.00",
+            "account": "2290",
+            "balance": "23456.70",
+            "counterparty": "rentpay.flat9@ybl",
+            "reference": "634212345608"
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"1200.00\",\"account\":\"XXXXXX2290\",\"balance\":\"23456.70\",\"counterparty\":\"rentpay.flat9@ybl\",\"reference\":\"634212345608\"}"
+        },
+        {
+          "id": "u09",
+          "extraction": {
+            "type": "debit",
+            "amount": "85.00",
+            "account": "6612",
+            "balance": null,
+            "counterparty": "juicecorner.raj@paytm",
+            "reference": "634212345609"
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"85.00\",\"account\":\"XX6612\",\"balance\":null,\"counterparty\":\"juicecorner.raj@paytm\",\"reference\":\"634212345609\"}"
+        },
+        {
+          "id": "u10",
+          "extraction": {
+            "type": "debit",
+            "amount": "49.00",
+            "account": "4410",
+            "balance": null,
+            "counterparty": "metro.recharge@axl",
+            "reference": "634212345610"
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"49.00\",\"account\":\"X4410\",\"balance\":null,\"counterparty\":\"metro.recharge@axl\",\"reference\":\"634212345610\"}"
+        },
+        {
+          "id": "c01",
+          "extraction": {
+            "type": "credit",
+            "amount": "500.00",
+            "account": "1234",
+            "balance": null,
+            "counterparty": "ravi.kumar@okicici",
+            "reference": "634212345611"
+          },
+          "reply": "{\"type\":\"credit\",\"amount\":\"500.00\",\"account\":\"xx1234\",\"balance\":null,\"counterparty\":\"ravi.kumar@okicici\",\"reference\":\"634212345611\"}"
+        },
+        {
+          "id": "c02",
+          "extraction": {
+            "type": "credit",
+            "amount": "1500.00",
+            "account": "5678",
+            "balance": null,
+            "counterparty": null,
+            "reference": "634212345612"
+          },
+          "reply": "{\"type\":\"credit\",\"amount\":\"1500.00\",\"account\":\"X5678\",\"balance\":null,\"counterparty\":null,\"reference\":\"634212345612\"}"
+        },
+        {
+          "id": "c03",
+          "extraction": {
+            "type": "credit",
+            "amount": "3200.00",
+            "account": "902",
+            "balance": null,
+            "counterparty": "priya nair",
+            "reference": "634212345613ICICIBANK"
+          },
+          "reply": "{\"type\":\"credit\",\"amount\":\"3200.00\",\"account\":\"XX902\",\"balance\":null,\"counterparty\":\"PRIYA NAIR\",\"reference\":\"634212345613-ICICI Bank\"}"
+        },
+        {
+          "id": "c04",
+          "extraction": {
+            "type": "credit",
+            "amount": "750.00",
+            "account": "3311",
+            "balance": null,
+            "counterparty": "sneha gupta",
+            "reference": "634212345614"
+          },
+          "reply": "{\"type\":\"credit\",\"amount\":\"750.00\",\"account\":\"XX3311\",\"balance\":null,\"counterparty\":\"SNEHA GUPTA\",\"reference\":\"634212345614\"}"
+        },
+        {
+          "id": "c05",
+          "extraction": {
+            "type": "credit",
+            "amount": "1000.00",
+            "account": "4410",
+            "balance": null,
+            "counterparty": "arjun.m@okaxis",
+            "reference": "634212345615"
+          },
+          "reply": "{\"type\":\"credit\",\"amount\":\"1000.00\",\"account\":\"X4410\",\"balance\":null,\"counterparty\":\"arjun.m@okaxis\",\"reference\":\"634212345615\"}"
+        },
+        {
+          "id": "c06",
+          "extraction": {
+            "type": "credit",
+            "amount": "260.00",
+            "account": "2290",
+            "balance": "23716.70",
+            "counterparty": "rohan.d@ybl",
+            "reference": "634212345616"
+          },
+          "reply": "{\"type\":\"credit\",\"amount\":\"260.00\",\"account\":\"XXXXXX2290\",\"balance\":\"23716.70\",\"counterparty\":\"rohan.d@ybl\",\"reference\":\"634212345616\"}"
+        },
+        {
+          "id": "c07",
+          "extraction": {
+            "type": "credit",
+            "amount": "5000.00",
+            "account": "7781",
+            "balance": null,
+            "counterparty": "dad.sharma@oksbi",
+            "reference": "634212345617"
+          },
+          "reply": "{\"type\":\"credit\",\"amount\":\"5000.00\",\"account\":\"XX7781\",\"balance\":null,\"counterparty\":\"dad.sharma@oksbi\",\"reference\":\"634212345617\"}"
+        },
+        {
+          "id": "c08",
+          "extraction": {
+            "type": "credit",
+            "amount": "400.00",
+            "account": "8820",
+            "balance": "9120.40",
+            "counterparty": "kiran.p@okhdfcbank",
+            "reference": "634212345618"
+          },
+          "reply": "{\"type\":\"credit\",\"amount\":\"400.00\",\"account\":\"XXX8820\",\"balance\":\"9120.40\",\"counterparty\":\"kiran.p@okhdfcbank\",\"reference\":\"634212345618\"}"
+        },
+        {
+          "id": "k01",
+          "extraction": {
+            "type": "debit",
+            "amount": "1299.00",
+            "account": "4321",
+            "balance": null,
+            "counterparty": "amazon pay india",
+            "reference": null
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"1299.00\",\"account\":\"4321\",\"balance\":null,\"counterparty\":\"AMAZON PAY INDIA\",\"reference\":null}"
+        },
+        {
+          "id": "k02",
+          "extraction": {
+            "type": "debit",
+            "amount": "640.00",
+            "account": "7742",
+            "balance": "48360.00",
+            "counterparty": "swiggy",
+            "reference": null
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"640.00\",\"account\":\"7742\",\"balance\":\"48360.00\",\"counterparty\":\"SWIGGY\",\"reference\":null}"
+        },
+        {
+          "id": "k03",
+          "extraction": {
+            "type": "debit",
+            "amount": "2150.00",
+            "account": "5519",
+            "balance": null,
+            "counterparty": "reliance smart",
+            "reference": null
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"2150.00\",\"account\":\"5519\",\"balance\":null,\"counterparty\":\"RELIANCE SMART\",\"reference\":null}"
+        },
+        {
+          "id": "k04",
+          "extraction": {
+            "type": "debit",
+            "amount": "2450.00",
+            "account": "8834",
+            "balance": "97550.00",
+            "counterparty": "flipkart",
+            "reference": null
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"2450.00\",\"account\":\"8834\",\"balance\":\"97550.00\",\"counterparty\":\"FLIPKART\",\"reference\":null}"
+        },
+        {
+          "id": "k05",
+          "extraction": {
+            "type": "debit",
+            "amount": "899.00",
+            "account": "6620",
+            "balance": "14210.55",
+            "counterparty": "bookmyshow",
+            "reference": null
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"899.00\",\"account\":\"XX6620\",\"balance\":\"14210.55\",\"counterparty\":\"BOOKMYSHOW\",\"reference\":null}"
+        },
+        {
+          "id": "k06",
+          "extraction": {
+            "type": "debit",
+            "amount": "3999.00",
+            "account": "2207",
+            "balance": "112001.00",
+            "counterparty": "croma",
+            "reference": null
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"3999.00\",\"account\":\"2207\",\"balance\":\"112001.00\",\"counterparty\":\"CROMA\",\"reference\":null}"
+        },
+        {
+          "id": "k07",
+          "extraction": {
+            "type": "debit",
+            "amount": "1180.00",
+            "account": "9031",
+            "balance": "64820.00",
+            "counterparty": "uber india",
+            "reference": null
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"1180.00\",\"account\":\"9031\",\"balance\":\"64820.00\",\"counterparty\":\"UBER INDIA\",\"reference\":null}"
+        },
+        {
+          "id": "k08",
+          "extraction": {
+            "type": "debit",
+            "amount": "455.00",
+            "account": "3390",
+            "balance": "39545.00",
+            "counterparty": "zepto",
+            "reference": null
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"455.00\",\"account\":\"3390\",\"balance\":\"39545.00\",\"counterparty\":\"ZEPTO\",\"reference\":null}"
+        },
+        {
+          "id": "t01",
+          "extraction": {
+            "type": "debit",
+            "amount": "5000.00",
+            "account": "1234",
+            "balance": "12345.67",
+            "counterparty": "atm s1an1234",
+            "reference": null
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"5000.00\",\"account\":\"xx1234\",\"balance\":\"12345.67\",\"counterparty\":\"ATM S1AN1234\",\"reference\":null}"
+        },
+        {
+          "id": "t02",
+          "extraction": {
+            "type": "credit",
+            "amount": "85000.00",
+            "account": "3311",
+            "balance": "102345.67",
+            "counterparty": "acme tech pvt ltd",
+            "reference": "AXISN26335001234"
+          },
+          "reply": "{\"type\":\"credit\",\"amount\":\"85000.00\",\"account\":\"XX3311\",\"balance\":\"102345.67\",\"counterparty\":\"ACME TECH PVT LTD\",\"reference\":\"AXISN26335001234\"}"
+        },
+        {
+          "id": "t03",
+          "extraction": {
+            "type": "debit",
+            "amount": "10000.00",
+            "account": "902",
+            "balance": "4512.30",
+            "counterparty": "rajesh kumar",
+            "reference": "634212345619"
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"10000.00\",\"account\":\"XX902\",\"balance\":\"4512.30\",\"counterparty\":\"RAJESH KUMAR\",\"reference\":\"634212345619\"}"
+        },
+        {
+          "id": "t04",
+          "extraction": {
+            "type": "debit",
+            "amount": "25000.00",
+            "account": "5678",
+            "balance": null,
+            "counterparty": "mehta homes",
+            "reference": "SBIN226342001234"
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"25000.00\",\"account\":\"X5678\",\"balance\":null,\"counterparty\":\"MEHTA HOMES\",\"reference\":\"SBIN226342001234\"}"
+        },
+        {
+          "id": "t05",
+          "extraction": {
+            "type": "debit",
+            "amount": "1499.00",
+            "account": "4410",
+            "balance": "8711.20",
+            "counterparty": "insurance premium",
+            "reference": null
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"1499.00\",\"account\":\"X4410\",\"balance\":\"8711.20\",\"counterparty\":\"INSURANCE PREMIUM\",\"reference\":null}"
+        },
+        {
+          "id": "t06",
+          "extraction": {
+            "type": "credit",
+            "amount": "312.45",
+            "account": "7781",
+            "balance": "20134.88",
+            "counterparty": null,
+            "reference": null
+          },
+          "reply": "{\"type\":\"credit\",\"amount\":\"312.45\",\"account\":\"XX7781\",\"balance\":\"20134.88\",\"counterparty\":null,\"reference\":null}"
+        },
+        {
+          "id": "w01",
+          "extraction": {
+            "type": "debit",
+            "amount": "120.00",
+            "account": null,
+            "balance": "880.00",
+            "counterparty": "sharma tea stall",
+            "reference": "34567890123"
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"120.00\",\"account\":null,\"balance\":\"880.00\",\"counterparty\":\"Sharma Tea Stall\",\"reference\":\"34567890123\"}"
+        },
+        {
+          "id": "w02",
+          "extraction": {
+            "type": "credit",
+            "amount": "500.00",
+            "account": null,
+            "balance": "1240.00",
+            "counterparty": "amazon pay",
+            "reference": "AP2612081234"
+          },
+          "reply": "{\"type\":\"credit\",\"amount\":\"500.00\",\"account\":null,\"balance\":\"1240.00\",\"counterparty\":\"Amazon Pay\",\"reference\":\"AP2612081234\"}"
+        },
+        {
+          "id": "w03",
+          "extraction": {
+            "type": "debit",
+            "amount": "349.00",
+            "account": null,
+            "balance": null,
+            "counterparty": "zomato",
+            "reference": null
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"349.00\",\"account\":null,\"balance\":null,\"counterparty\":\"ZOMATO\",\"reference\":null}"
+        },
+        {
+          "id": "w04",
+          "extraction": {
+            "type": "debit",
+            "amount": "2317.00",
+            "account": null,
+            "balance": null,
+            "counterparty": "simpl",
+            "reference": null
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"2317.00\",\"account\":null,\"balance\":null,\"counterparty\":\"Simpl\",\"reference\":null}"
+        },
+        {
+          "id": "n01",
+          "extraction": {
+            "type": null,
+            "amount": "1299.00",
+            "account": "4321",
+            "balance": null,
+            "counterparty": "amazon",
+            "reference": null
+          },
+          "reply": "{\"type\":null,\"amount\":\"1299.00\",\"account\":\"4321\",\"balance\":null,\"counterparty\":\"AMAZON\",\"reference\":null}"
+        },
+        {
+          "id": "n02",
+          "extraction": {
+            "type": null,
+            "amount": "500.00",
+            "account": null,
+            "balance": null,
+            "counterparty": "ravi.kumar@okicici",
+            "reference": null
+          },
+          "reply": "{\"type\":null,\"amount\":\"500.00\",\"account\":null,\"balance\":null,\"counterparty\":\"ravi.kumar@okicici\",\"reference\":null}"
+        },
+        {
+          "id": "n03",
+          "extraction": {
+            "type": null,
+            "amount": "649.00",
+            "account": "1234",
+            "balance": null,
+            "counterparty": "netflix",
+            "reference": null
+          },
+          "reply": "{\"type\":null,\"amount\":\"649.00\",\"account\":\"XX1234\",\"balance\":null,\"counterparty\":\"NETFLIX\",\"reference\":null}"
+        },
+        {
+          "id": "n04",
+          "extraction": {
+            "type": null,
+            "amount": "4250.00",
+            "account": "9876",
+            "balance": null,
+            "counterparty": null,
+            "reference": null
+          },
+          "reply": "{\"account\":\"XX9876\",\"amount\":\"4250.00\",\"balance\":null,\"counterparty\":null,\"reference\":null,\"type\":null}"
+        },
+        {
+          "id": "n05",
+          "extraction": {
+            "type": null,
+            "amount": null,
+            "account": null,
+            "balance": null,
+            "counterparty": null,
+            "reference": null
+          },
+          "reply": "{\"type\":null,\"amount\":null,\"account\":null,\"balance\":null,\"counterparty\":null,\"reference\":null}"
+        },
+        {
+          "id": "n06",
+          "extraction": {
+            "type": null,
+            "amount": null,
+            "account": "5678",
+            "balance": "12345.67",
+            "counterparty": null,
+            "reference": null
+          },
+          "reply": "{\"type\":null,\"amount\":null,\"account\":\"X5678\",\"balance\":\"12345.67\",\"counterparty\":null,\"reference\":null}"
+        },
+        {
+          "id": "n07",
+          "extraction": {
+            "type": null,
+            "amount": "1299.00",
+            "account": "7742",
+            "balance": null,
+            "counterparty": "amazon",
+            "reference": null
+          },
+          "reply": "{\"type\":null,\"amount\":\"1299.00\",\"account\":\"ICICI Bank Card XX7742\",\"balance\":null,\"counterparty\":\"AMAZON\",\"reference\":null}"
+        },
+        {
+          "id": "n08",
+          "extraction": {
+            "type": null,
+            "amount": "250.00",
+            "account": "3311",
+            "balance": null,
+            "counterparty": "chai.stall@okaxis",
+            "reference": null
+          },
+          "reply": "{\"type\":null,\"amount\":\"250.00\",\"account\":\"XX3311\",\"balance\":null,\"counterparty\":\"chai.stall@okaxis\",\"reference\":null}"
+        },
+        {
+          "id": "n09",
+          "extraction": {
+            "type": null,
+            "amount": null,
+            "account": "4321",
+            "balance": null,
+            "counterparty": null,
+            "reference": null
+          },
+          "reply": "{\"type\":null,\"amount\":null,\"account\":\"XX4321\",\"balance\":null,\"counterparty\":null,\"reference\":null}"
+        },
+        {
+          "id": "n10",
+          "extraction": {
+            "type": null,
+            "amount": null,
+            "account": null,
+            "balance": null,
+            "counterparty": null,
+            "reference": null
+          },
+          "reply": "{\"type\":null,\"amount\":null,\"account\":null,\"balance\":null,\"counterparty\":null,\"reference\":null}"
+        },
+        {
+          "id": "n11",
+          "extraction": {
+            "type": null,
+            "amount": null,
+            "account": "2290",
+            "balance": null,
+            "counterparty": "spotify",
+            "reference": null
+          },
+          "reply": "{\"type\":null,\"amount\":null,\"account\":\"XX2290\",\"balance\":null,\"counterparty\":\"SPOTIFY\",\"reference\":null}"
+        },
+        {
+          "id": "n12",
+          "extraction": {
+            "type": null,
+            "amount": "15000.00",
+            "account": "7781",
+            "balance": null,
+            "counterparty": null,
+            "reference": "000123"
+          },
+          "reply": "{\"type\":null,\"amount\":\"15000.00\",\"account\":\"XX7781\",\"balance\":null,\"counterparty\":null,\"reference\":\"000123\"}"
+        },
+        {
+          "id": "x01",
+          "extraction": {
+            "type": "credit",
+            "amount": "799.00",
+            "account": "1234",
+            "balance": null,
+            "counterparty": "myntra",
+            "reference": null
+          },
+          "reply": "{\"type\":\"credit\",\"amount\":\"799.00\",\"account\":\"XX1234\",\"balance\":null,\"counterparty\":\"MYNTRA\",\"reference\":null}"
+        },
+        {
+          "id": "x02",
+          "extraction": {
+            "type": "credit",
+            "amount": "1299.00",
+            "account": "7742",
+            "balance": "49659.00",
+            "counterparty": "amazon",
+            "reference": null
+          },
+          "reply": "{\"type\":\"credit\",\"amount\":\"1299.00\",\"account\":\"7742\",\"balance\":\"49659.00\",\"counterparty\":\"AMAZON\",\"reference\":null}"
+        },
+        {
+          "id": "x04",
+          "extraction": {
+            "type": "credit",
+            "amount": "2000.00",
+            "account": "4410",
+            "balance": "10711.20",
+            "counterparty": null,
+            "reference": null
+          },
+          "reply": "{\"type\":\"credit\",\"amount\":\"2000.00\",\"account\":\"X4410\",\"balance\":\"10711.20\",\"counterparty\":null,\"reference\":null}"
+        },
+        {
+          "id": "x05",
+          "extraction": {
+            "type": "debit",
+            "amount": "300.00",
+            "account": "3311",
+            "balance": null,
+            "counterparty": "aarav.toys@okicici",
+            "reference": "634212345620"
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"300.00\",\"account\":\"XX3311\",\"balance\":null,\"counterparty\":\"aarav.toys@okicici\",\"reference\":\"634212345620\"}"
+        },
+        {
+          "id": "x06",
+          "extraction": {
+            "type": "debit",
+            "amount": "125000.00",
+            "account": "3311",
+            "balance": "3456.10",
+            "counterparty": "sunrise motors",
+            "reference": "AXISR52026120812345"
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"125000.00\",\"account\":\"XX3311\",\"balance\":\"3456.10\",\"counterparty\":\"SUNRISE MOTORS\",\"reference\":\"AXISR52026120812345\"}"
+        },
+        {
+          "id": "x07",
+          "extraction": {
+            "type": "debit",
+            "amount": "1050.00",
+            "account": "2290",
+            "balance": null,
+            "counterparty": "dhruv.k@okaxis",
+            "reference": "634212345621"
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"1050.00\",\"account\":\"XX2290\",\"balance\":null,\"counterparty\":\"dhruv.k@okaxis\",\"reference\":\"634212345621\"}"
+        },
+        {
+          "id": "x08",
+          "extraction": {
+            "type": "debit",
+            "amount": "75.00",
+            "account": "1234",
+            "balance": null,
+            "counterparty": "upi-metro recharge",
+            "reference": "634212345622"
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"75.00\",\"account\":\"*1234\",\"balance\":null,\"counterparty\":\"UPI-METRO RECHARGE\",\"reference\":\"634212345622\"}"
+        },
+        {
+          "id": "x09",
+          "extraction": {
+            "type": "debit",
+            "amount": "3000.00",
+            "account": "902",
+            "balance": "1512.30",
+            "counterparty": "icici bank card xx7742",
+            "reference": null
+          },
+          "reply": "{\"type\":\"debit\",\"amount\":\"3000.00\",\"account\":\"XX902\",\"balance\":\"1512.30\",\"counterparty\":\"ICICI Bank Card XX7742\",\"reference\":null}"
+        },
+        {
+          "id": "x10",
+          "extraction": {
+            "type": "credit",
+            "amount": "25.00",
+            "account": null,
+            "balance": "1265.00",
+            "counterparty": "amazon pay",
+            "reference": null
+          },
+          "reply": "{\"type\":\"credit\",\"amount\":\"25.00\",\"account\":null,\"balance\":\"1265.00\",\"counterparty\":\"Amazon Pay\",\"reference\":null}"
+        },
+        {
+          "id": "x12",
+          "extraction": {
+            "type": "credit",
+            "amount": "8000.00",
+            "account": "1234",
+            "balance": "20345.67",
+            "counterparty": null,
+            "reference": "NULL"
+          },
+          "reply": "{\"type\":\"credit\",\"amount\":\"8000.00\",\"account\":\"XX1234\",\"balance\":\"20345.67\",\"counterparty\":null,\"reference\":\"null\"}"
+        }
+      ],
+      "usage": [
+        {
+          "inputTokens": 558,
+          "outputTokens": 49,
+          "thinkingTokens": 327
+        },
+        {
+          "inputTokens": 551,
+          "outputTokens": 49,
+          "thinkingTokens": 196
+        },
+        {
+          "inputTokens": 554,
+          "outputTokens": 47,
+          "thinkingTokens": 324
+        },
+        {
+          "inputTokens": 562,
+          "outputTokens": 47,
+          "thinkingTokens": 220
+        },
+        {
+          "inputTokens": 551,
+          "outputTokens": 51,
+          "thinkingTokens": 301
+        },
+        {
+          "inputTokens": 557,
+          "outputTokens": 47,
+          "thinkingTokens": 274
+        },
+        {
+          "inputTokens": 549,
+          "outputTokens": 50,
+          "thinkingTokens": 184
+        },
+        {
+          "inputTokens": 559,
+          "outputTokens": 56,
+          "thinkingTokens": 257
+        },
+        {
+          "inputTokens": 558,
+          "outputTokens": 49,
+          "thinkingTokens": 331
+        },
+        {
+          "inputTokens": 548,
+          "outputTokens": 51,
+          "thinkingTokens": 300
+        },
+        {
+          "inputTokens": 545,
+          "outputTokens": 52,
+          "thinkingTokens": 244
+        },
+        {
+          "inputTokens": 528,
+          "outputTokens": 43,
+          "thinkingTokens": 317
+        },
+        {
+          "inputTokens": 537,
+          "outputTokens": 49,
+          "thinkingTokens": 243
+        },
+        {
+          "inputTokens": 562,
+          "outputTokens": 50,
+          "thinkingTokens": 415
+        },
+        {
+          "inputTokens": 536,
+          "outputTokens": 51,
+          "thinkingTokens": 225
+        },
+        {
+          "inputTokens": 554,
+          "outputTokens": 50,
+          "thinkingTokens": 269
+        },
+        {
+          "inputTokens": 544,
+          "outputTokens": 51,
+          "thinkingTokens": 226
+        },
+        {
+          "inputTokens": 559,
+          "outputTokens": 53,
+          "thinkingTokens": 248
+        },
+        {
+          "inputTokens": 558,
+          "outputTokens": 44,
+          "thinkingTokens": 252
+        },
+        {
+          "inputTokens": 558,
+          "outputTokens": 44,
+          "thinkingTokens": 307
+        },
+        {
+          "inputTokens": 546,
+          "outputTokens": 46,
+          "thinkingTokens": 150
+        },
+        {
+          "inputTokens": 555,
+          "outputTokens": 46,
+          "thinkingTokens": 386
+        },
+        {
+          "inputTokens": 543,
+          "outputTokens": 48,
+          "thinkingTokens": 262
+        },
+        {
+          "inputTokens": 553,
+          "outputTokens": 45,
+          "thinkingTokens": 232
+        },
+        {
+          "inputTokens": 542,
+          "outputTokens": 45,
+          "thinkingTokens": 138
+        },
+        {
+          "inputTokens": 527,
+          "outputTokens": 44,
+          "thinkingTokens": 279
+        },
+        {
+          "inputTokens": 546,
+          "outputTokens": 49,
+          "thinkingTokens": 340
+        },
+        {
+          "inputTokens": 557,
+          "outputTokens": 54,
+          "thinkingTokens": 311
+        },
+        {
+          "inputTokens": 553,
+          "outputTokens": 54,
+          "thinkingTokens": 160
+        },
+        {
+          "inputTokens": 543,
+          "outputTokens": 53,
+          "thinkingTokens": 227
+        },
+        {
+          "inputTokens": 539,
+          "outputTokens": 46,
+          "thinkingTokens": 276
+        },
+        {
+          "inputTokens": 534,
+          "outputTokens": 45,
+          "thinkingTokens": 210
+        },
+        {
+          "inputTokens": 526,
+          "outputTokens": 46,
+          "thinkingTokens": 238
+        },
+        {
+          "inputTokens": 526,
+          "outputTokens": 45,
+          "thinkingTokens": 260
+        },
+        {
+          "inputTokens": 529,
+          "outputTokens": 40,
+          "thinkingTokens": 274
+        },
+        {
+          "inputTokens": 513,
+          "outputTokens": 39,
+          "thinkingTokens": 169
+        },
+        {
+          "inputTokens": 537,
+          "outputTokens": 41,
+          "thinkingTokens": 205
+        },
+        {
+          "inputTokens": 537,
+          "outputTokens": 47,
+          "thinkingTokens": 210
+        },
+        {
+          "inputTokens": 541,
+          "outputTokens": 41,
+          "thinkingTokens": 329
+        },
+        {
+          "inputTokens": 536,
+          "outputTokens": 43,
+          "thinkingTokens": 237
+        },
+        {
+          "inputTokens": 524,
+          "outputTokens": 35,
+          "thinkingTokens": 147
+        },
+        {
+          "inputTokens": 526,
+          "outputTokens": 40,
+          "thinkingTokens": 223
+        },
+        {
+          "inputTokens": 524,
+          "outputTokens": 46,
+          "thinkingTokens": 195
+        },
+        {
+          "inputTokens": 538,
+          "outputTokens": 44,
+          "thinkingTokens": 363
+        },
+        {
+          "inputTokens": 537,
+          "outputTokens": 37,
+          "thinkingTokens": 223
+        },
+        {
+          "inputTokens": 531,
+          "outputTokens": 38,
+          "thinkingTokens": 151
+        },
+        {
+          "inputTokens": 531,
+          "outputTokens": 42,
+          "thinkingTokens": 294
+        },
+        {
+          "inputTokens": 527,
+          "outputTokens": 41,
+          "thinkingTokens": 460
+        },
+        {
+          "inputTokens": 533,
+          "outputTokens": 41,
+          "thinkingTokens": 171
+        },
+        {
+          "inputTokens": 539,
+          "outputTokens": 44,
+          "thinkingTokens": 469
+        },
+        {
+          "inputTokens": 538,
+          "outputTokens": 43,
+          "thinkingTokens": 170
+        },
+        {
+          "inputTokens": 542,
+          "outputTokens": 53,
+          "thinkingTokens": 343
+        },
+        {
+          "inputTokens": 554,
+          "outputTokens": 54,
+          "thinkingTokens": 101
+        },
+        {
+          "inputTokens": 541,
+          "outputTokens": 50,
+          "thinkingTokens": 273
+        },
+        {
+          "inputTokens": 534,
+          "outputTokens": 50,
+          "thinkingTokens": 246
+        },
+        {
+          "inputTokens": 549,
+          "outputTokens": 49,
+          "thinkingTokens": 185
+        },
+        {
+          "inputTokens": 523,
+          "outputTokens": 41,
+          "thinkingTokens": 258
+        },
+        {
+          "inputTokens": 538,
+          "outputTokens": 46,
+          "thinkingTokens": 181
+        }
+      ],
+      "waitedMs": 197000
+    }
+  ]
+}

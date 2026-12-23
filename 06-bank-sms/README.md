@@ -67,4 +67,61 @@ npm run summary -- results/<run>.json [more runs]
 
 ## Results
 
-No real run yet.
+`results/sample-run-2026-12-08-groq-1.json`, `results/sample-run-2026-12-10-groq-2.json` and `results/sample-run-2026-12-10-groq-3.json`: three runs, each sending all 58 SMS to both models through Groq (116 calls a run, no failed calls, no bad replies). Run 1 was on 8 December, right after the cases, setups and grader were committed (`367b76c`); runs 2 and 3 were on 10 December, with no code change in between. A second run started on 8 December stalled on Groq's daily token limit for gpt-oss-120b and was stopped after 30 minutes; it saved nothing, so it is not counted. The parser is deterministic and gave the same answer to every SMS in every run.
+
+Runs 1 / 2 / 3, "right" meaning type and amount right:
+
+| Setup | Right (of 46) | Wrong type | Wrong amount | Missed | Right nulls (of 12) | Phantom transactions | Bad replies | Failed calls | LLM calls per run |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| parser | 34 / 34 / 34 | 5 / 5 / 5 | 0 / 0 / 0 | 7 / 7 / 7 | 3 / 3 / 3 | 9 / 9 / 9 | 0 / 0 / 0 | 0 / 0 / 0 | 0 |
+| gpt-oss-120b | 45 / 46 / 45 | 0 / 0 / 0 | 0 / 0 / 0 | 1 / 0 / 1 | 12 / 12 / 12 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 58 |
+| gpt-oss-120b + checks | 45 / 46 / 45 | 0 / 0 / 0 | 0 / 0 / 0 | 1 / 0 / 1 | 12 / 12 / 12 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 58 |
+| parser, then gpt-oss-120b + checks | 41 / 41 / 41 | 5 / 5 / 5 | 0 / 0 / 0 | 0 / 0 / 0 | 3 / 3 / 3 | 9 / 9 / 9 | 0 / 0 / 0 | 0 / 0 / 0 | 10 |
+| gpt-oss-20b | 46 / 46 / 46 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 11 / 12 / 12 | 1 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 58 |
+| gpt-oss-20b + checks | 46 / 46 / 46 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 11 / 12 / 12 | 1 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 58 |
+| parser, then gpt-oss-20b + checks | 41 / 41 / 41 | 5 / 5 / 5 | 0 / 0 / 0 | 0 / 0 / 0 | 3 / 3 / 3 | 9 / 9 / 9 | 0 / 0 / 0 | 0 / 0 / 0 | 10 |
+
+Other fields right, on the 46 transactions, runs 1 / 2 / 3:
+
+| Setup | account | balance | counterparty | reference |
+| :--- | :--- | :--- | :--- | :--- |
+| parser | 45 / 45 / 45 | 42 / 42 / 42 | 12 / 12 / 12 | 32 / 32 / 32 |
+| gpt-oss-120b | 46 / 46 / 46 | 46 / 46 / 46 | 41 / 39 / 42 | 45 / 45 / 45 |
+| gpt-oss-120b + checks | 46 / 46 / 46 | 46 / 46 / 46 | 41 / 39 / 42 | 45 / 45 / 45 |
+| parser, then gpt-oss-120b + checks | 45 / 45 / 45 | 42 / 42 / 42 | 17 / 17 / 17 | 33 / 33 / 33 |
+| gpt-oss-20b | 46 / 46 / 46 | 46 / 45 / 46 | 40 / 41 / 41 | 42 / 44 / 44 |
+| gpt-oss-20b + checks | 46 / 46 / 46 | 46 / 45 / 46 | 40 / 41 / 41 | 42 / 44 / 45 |
+| parser, then gpt-oss-20b + checks | 45 / 45 / 45 | 42 / 42 / 42 | 17 / 17 / 17 | 33 / 33 / 33 |
+
+The parser's counterparty count is low partly because it removes every `x` from an SMS before reading it, which breaks the `@okaxis` and `@axl` UPI IDs in `c05`, `u10` and `x07`; that is upstream issue [#28](https://github.com/saurabhgupta050890/transaction-sms-parser/issues/28). The models' counterparty misses are mostly SMS whose label allows only null (`t01`, `t06`, `w02`, `x04`, `x09`, `x10`, `x12`), where a model named the bank, ATM, card or wallet instead, such as "federal bank" for an interest credit or "hdfc bank atm" for a cash deposit.
+
+Right by group, runs 1 / 2 / 3:
+
+| Setup | upi debit (10) | upi credit (8) | card (8) | transfer (6) | wallet (4) | tricky (10) | not a transaction (12) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| parser | 5 / 5 / 5 | 8 / 8 / 8 | 7 / 7 / 7 | 5 / 5 / 5 | 4 / 4 / 4 | 5 / 5 / 5 | 3 / 3 / 3 |
+| gpt-oss-120b | 10 / 10 / 10 | 8 / 8 / 8 | 8 / 8 / 8 | 6 / 6 / 6 | 3 / 4 / 3 | 10 / 10 / 10 | 12 / 12 / 12 |
+| gpt-oss-120b + checks | 10 / 10 / 10 | 8 / 8 / 8 | 8 / 8 / 8 | 6 / 6 / 6 | 3 / 4 / 3 | 10 / 10 / 10 | 12 / 12 / 12 |
+| parser, then gpt-oss-120b + checks | 10 / 10 / 10 | 8 / 8 / 8 | 7 / 7 / 7 | 6 / 6 / 6 | 4 / 4 / 4 | 6 / 6 / 6 | 3 / 3 / 3 |
+| gpt-oss-20b | 10 / 10 / 10 | 8 / 8 / 8 | 8 / 8 / 8 | 6 / 6 / 6 | 4 / 4 / 4 | 10 / 10 / 10 | 11 / 12 / 12 |
+| gpt-oss-20b + checks | 10 / 10 / 10 | 8 / 8 / 8 | 8 / 8 / 8 | 6 / 6 / 6 | 4 / 4 / 4 | 10 / 10 / 10 | 11 / 12 / 12 |
+| parser, then gpt-oss-20b + checks | 10 / 10 / 10 | 8 / 8 / 8 | 7 / 7 / 7 | 6 / 6 / 6 | 4 / 4 / 4 | 6 / 6 / 6 | 3 / 3 / 3 |
+
+Tokens and rate limit waits, runs 1 / 2 / 3:
+
+| Model | Input tokens | Output tokens | Thinking tokens | Waited on rate limits (s) |
+| :--- | :--- | :--- | :--- | :--- |
+| gpt-oss-120b | 31440 / 31440 / 31440 | 2709 / 2689 / 2691 | 14929 / 14864 / 14629 | 167 / 178 / 101 |
+| gpt-oss-20b | 31440 / 31440 / 31440 | 2706 / 2704 / 2694 | 14904 / 15027 / 14806 | 206 / 233 / 197 |
+
+- **The parser turned 9 of the 12 non transactions into transactions**, in every run: the OTP, the money request, the upcoming Netflix autopay, the loan EMI reminder, the cashback offer, the declined card spend, the failed UPI payment, the card statement and the returned cheque. As noted above, it doesn't claim to filter these; this is what happens if an app feeds it every SMS.
+- **On real transactions it was right on 34 of 46.** It missed 7: five with no type (four UPI debits worded "Sent Rs.", from two templates used twice each, and the ATM withdrawal) and two with no amount (`u02`, SBI's "debited by 120.0", and the `₹` SMS, `x07`). Its debit pattern looks for "sent to", not "Sent Rs.". The HDFC template (`u01`, `u06`) is already reported upstream as [#26](https://github.com/saurabhgupta050890/transaction-sms-parser/issues/26), closed in May when 3.3.3 fixed its reference number; on 3.3.3 the type is still empty. The Kotak template (`u05`, `u10`) has the same cause. It gave the wrong direction for 5:
+  - Three come from the order of its checks: debit words (`payment`, `tran`, `debit`) are checked before credit words, so a refund "for your payment" (`x01`), a cashback "on Kotak Debit Card spends" (`x04`) and a cashback "for your bill payment" (`x10`) read as debits, though each also says "credited" or "refund".
+  - A reversal "for the transaction" (`x02`) has no credit word the parser knows ("reversed" is not on its list), and `tran` matches "transaction".
+  - A spend on an HSBC card "used for" INR 1,180 (`k07`) misses the `used at` pattern. The parser turns "Credit Card" into `c_card` before it looks, so the credit it finds is the one in "Available credit limit".
+
+  Checking credit words first is not the fix it looks like: run on the parser's own processed text, it fixes `x01`, `x04` and `x10` and breaks two right debits, `u03` and `u09` ("debited … credited to" the payee). Three of the 12 (`x01`, `x04`, `x07`) are the SMS written against rules I had read; set aside, it was right on 34 of 43.
+- **Both models were right on 45 or 46 of 46 and left every non transaction empty but one.** gpt-oss-120b returned no type for `w03` ("Rs.349 spent at ZOMATO using LazyPay. Total due: Rs.1,028…") in runs 1 and 3. That one is arguable: it is a pay later spend, and the prompt defines a debit as money that "has already left my account, card or wallet". It is the whole gap between the two models. gpt-oss-20b recorded the upcoming Netflix autopay (`n03`, "will be debited… on 10-12-26") as a debit in run 1. The small model did as well as the large one here.
+- **The checks in code changed no money answer.** They changed two values across the three runs: gpt-oss-20b twice wrote the string `"NULL"` as a reference (`n06` in run 1, `x12` in run 3), and the checks turned it into a real null. Only `x12` is scored, since `n06` is not a transaction. Every other amount, account and reference the models gave appears in its SMS.
+- **Parser first, LLM as fallback, fixed the 7 misses but none of the rest.** The fallback runs only when the parser has no type or no amount, so its 5 wrong directions and 9 phantom transactions came through unchanged. It would have called the model for 10 of 58 SMS: its 7 misses and 3 non transactions it had rightly left empty. (This setup reuses the model runs, so it made no calls of its own.)
+- **Cost:** each model used 31,440 input tokens a run, plus about 2,700 output and 15,000 thinking tokens.
