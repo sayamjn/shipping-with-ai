@@ -4,6 +4,8 @@ Companion code for [Shipping with AI](https://shippingwithai.quora.com/), notes 
 
 Each folder is a small, runnable experiment behind one article. Data is synthetic; nothing here contains real conversations or keys.
 
+New tests arrive by email on [Substack](https://sayamjn.substack.com), one issue per test. MIT licence ([`LICENSE`](LICENSE)); each folder's dependencies keep their own licences.
+
 ## Results
 
 Every number comes from the runs committed in each folder. Most are scored in code against hand labels; where a demo was graded by hand, its post says so. Each post has the full method and what the test does not prove. A demo gets its row when its post ships.
